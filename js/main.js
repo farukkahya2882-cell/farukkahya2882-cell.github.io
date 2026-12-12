@@ -293,4 +293,24 @@
       });
     });
   }
+
+  // Kod bloklarındaki "Kopyala" butonları (blog sayfaları)
+  const copyButtons = document.querySelectorAll('[data-copy-target]');
+  copyButtons.forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const target = document.getElementById(btn.dataset.copyTarget);
+      if (!target) return;
+      try {
+        await navigator.clipboard.writeText(target.textContent);
+        btn.textContent = 'Kopyalandı';
+        btn.classList.add('is-copied');
+        setTimeout(() => {
+          btn.textContent = 'Kopyala';
+          btn.classList.remove('is-copied');
+        }, 2000);
+      } catch (err) {
+        btn.textContent = 'Seçip kopyala';
+      }
+    });
+  });
 })();
