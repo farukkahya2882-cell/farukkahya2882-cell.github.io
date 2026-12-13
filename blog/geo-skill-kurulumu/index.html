@@ -24,6 +24,7 @@
 
 <meta name="theme-color" content="#0a0a0a">
 <link rel="stylesheet" href="../../css/style.css">
+<link rel="stylesheet" href="../../css/guide.css">
 
 <script type="application/ld+json">
 {
@@ -36,7 +37,7 @@
       "description": "Ücretsiz GEO-SEO skill'ini Claude Code'a kod bilmeden kurma rehberi.",
       "inLanguage": "tr",
       "datePublished": "2026-12-12",
-      "dateModified": "2026-12-12",
+      "dateModified": "2026-12-13",
       "mainEntityOfPage": "https://farukkahya2882-cell.github.io/blog/geo-skill-kurulumu/",
       "image": "https://farukkahya2882-cell.github.io/assets/og-image.jpg",
       "author": { "@id": "https://farukkahya2882-cell.github.io/#faruk" },
@@ -92,7 +93,7 @@
 }
 </script>
 </head>
-<body>
+<body class="guide-page">
 
 <a class="skip-link" href="#main">İçeriğe geç</a>
 
@@ -118,48 +119,81 @@
 </header>
 
 <main id="main">
-  <article class="article container">
+  <article class="guide container">
 
-    <header class="article__header">
-      <p class="article__meta">Rehber · <time datetime="2026-12-12">12 Aralık 2026</time> · Faruk Kahya</p>
-      <h1 class="article__title">GEO Skill'i Claude Code'a Nasıl Kurarsın? (Kod Bilmeden)</h1>
-      <p class="article__lead">Reel'in altına yorum yazıp buraya geldiysen doğru yerdesin. Sitenin ChatGPT, Gemini, Perplexity ve Google AI Overviews'ta ne kadar görünür olduğunu ölçen ücretsiz skill'i birkaç dakikada kuruyoruz.</p>
+    <header class="guide-hero">
+      <span class="guide__eyebrow">Ücretsiz rehber · 5 dakikada kurulum</span>
+      <h1 class="guide-hero__title">GEO Skill'i Claude Code'a <span class="guide-hero__accent">kod bilmeden</span> kur</h1>
+      <p class="guide-hero__lead">Reel'in altına yorum yazıp buraya geldiysen doğru yerdesin. Sitenin ChatGPT, Gemini, Perplexity ve Google AI Overviews'ta ne kadar görünür olduğunu ölçen ücretsiz skill'i birkaç dakikada kuruyoruz.</p>
+      <div class="guide-hero__stats">
+        <div class="guide-stat"><span class="guide-stat__value">0–100</span><span class="guide-stat__label">GEO puanı</span></div>
+        <div class="guide-stat"><span class="guide-stat__value">12K★</span><span class="guide-stat__label">GitHub yıldızı</span></div>
+        <div class="guide-stat"><span class="guide-stat__value">₺0</span><span class="guide-stat__label">MIT lisans</span></div>
+      </div>
+      <div class="guide-hero__actions">
+        <a class="guide-btn guide-btn--primary" href="#kurulum">Kuruluma geç <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+        <a class="guide-btn guide-btn--ghost" href="https://github.com/zubair-trabzada/geo-seo-claude" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg> GitHub'da gör</a>
+      </div>
+      <p class="guide-hero__meta">Faruk Kahya · <time datetime="2026-12-12">12 Aralık 2026</time></p>
     </header>
 
-    <aside class="article__callout" aria-label="Kısa cevap">
-      <p><strong>Kısa cevap:</strong> Aşağıdaki hazır mesajı kopyala, Claude Code'a yapıştır. Claude ne kuracağını anlatır, onayını alır ve kurar. Sonra <code>/geo quick https://siten.com</code> yazıp ilk analizini alırsın.</p>
-      <p><a class="article__link" href="https://github.com/zubair-trabzada/geo-seo-claude" target="_blank" rel="noopener noreferrer">Skill'in GitHub sayfası: geo-seo-claude</a></p>
+    <aside class="guide-quick" aria-labelledby="kisa-cevap">
+      <h2 class="guide-quick__title" id="kisa-cevap">Kısa cevap</h2>
+      <ol class="guide-quick__list">
+        <li class="guide-quick__item"><div><strong>Mesajı kopyala</strong><span>Aşağıdaki hazır kurulum mesajını al.</span></div></li>
+        <li class="guide-quick__item"><div><strong>Claude Code'a yapıştır</strong><span>Claude anlatır, onayını alır, kurar.</span></div></li>
+        <li class="guide-quick__item"><div><strong>Analizi başlat</strong><span><code>/geo quick https://siten.com</code> yaz.</span></div></li>
+      </ol>
     </aside>
 
-    <section class="article__section" aria-labelledby="nedir">
-      <h2 id="nedir">Bu skill ne işe yarıyor?</h2>
-      <p><strong>geo-seo-claude</strong>, Claude Code'a eklenen ücretsiz ve MIT lisanslı bir skill paketi. Bir web sitesini yapay zekâ arama motorlarının gözünden inceler ve 0–100 arası bir GEO puanı verir. Şunlara bakar:</p>
-      <ul class="article__list">
-        <li>İçeriğin yapay zekâ tarafından alıntılanmaya ne kadar uygun olduğu (citability)</li>
-        <li>GPTBot, ClaudeBot, PerplexityBot gibi botların siteye erişip erişemediği</li>
-        <li>llms.txt dosyası, yapılandırılmış veri (schema) ve teknik SEO</li>
-        <li>Markanın YouTube, Reddit, Wikipedia, LinkedIn gibi platformlarda geçip geçmediği</li>
-      </ul>
-      <p>Sonunda öncelik sırasına konmuş bir yapılacaklar listesi verir. İstersen bunu müşteriye verilecek bir rapora (PDF dahil) çevirir.</p>
+    <section class="guide__section" aria-labelledby="nedir">
+      <span class="guide__eyebrow">Ne ölçer?</span>
+      <h2 class="guide__h2" id="nedir">Siteni yapay zekânın gözünden incele</h2>
+      <p class="guide__text"><strong>geo-seo-claude</strong>, Claude Code'a eklenen ücretsiz ve MIT lisanslı bir skill paketi. Sitene yapay zekâ arama motorlarının gözünden bakar, 0–100 arası bir GEO puanı verir ve sonunda öncelik sırasına konmuş bir yapılacaklar listesi çıkarır. Baktığı dört ana alan:</p>
+      <div class="guide-agents">
+        <article class="agent-card">
+          <div class="agent-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+          <h3 class="agent-card__name">Alıntılanabilirlik</h3>
+          <code class="agent-card__id">/geo citability</code>
+          <p class="agent-card__desc">İçeriğinin ChatGPT ve Perplexity gibi sistemler tarafından alıntılanmaya ne kadar uygun olduğunu puanlar.</p>
+        </article>
+        <article class="agent-card">
+          <div class="agent-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 4v4M9 14h.01M15 14h.01"/></svg></div>
+          <h3 class="agent-card__name">Yapay zekâ botları</h3>
+          <code class="agent-card__id">/geo crawlers</code>
+          <p class="agent-card__desc">GPTBot, ClaudeBot, PerplexityBot gibi botların sitene girip giremediğini kontrol eder.</p>
+        </article>
+        <article class="agent-card">
+          <div class="agent-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg></div>
+          <h3 class="agent-card__name">Teknik altyapı</h3>
+          <code class="agent-card__id">/geo schema · /geo llmstxt</code>
+          <p class="agent-card__desc">llms.txt dosyasını, yapılandırılmış veriyi (schema) ve teknik SEO'yu inceler.</p>
+        </article>
+        <article class="agent-card">
+          <div class="agent-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg></div>
+          <h3 class="agent-card__name">Marka bilinirliği</h3>
+          <code class="agent-card__id">/geo audit</code>
+          <p class="agent-card__desc">Markanın YouTube, Reddit, Wikipedia, LinkedIn gibi platformlarda geçip geçmediğine bakar.</p>
+        </article>
+      </div>
     </section>
 
-    <section class="article__section" aria-labelledby="gerekenler">
-      <h2 id="gerekenler">Başlamadan önce gerekenler</h2>
-      <ol class="article__steps">
-        <li><strong>Claude Code:</strong> Claude'un bilgisayarında çalışan sürümü. Ücretli bir Claude aboneliğiyle kullanılır.</li>
-        <li><strong>Git:</strong> Windows'ta <a class="article__link" href="https://git-scm.com/downloads" target="_blank" rel="noopener noreferrer">Git for Windows</a> kur; içinden Git Bash çıkar.</li>
-        <li><strong>Python 3.10 veya üstü:</strong> Analiz betikleri bununla çalışır.</li>
-      </ol>
-      <p class="article__note">Hangisinin kurulu olduğunu bilmiyorsan dert etme: bir sonraki adımdaki mesaj Claude'a önce bunları kontrol etmesini söylüyor.</p>
-    </section>
+    <section class="guide__section" id="kurulum" aria-labelledby="kurulum-baslik">
+      <span class="guide__eyebrow">Kurulum</span>
+      <h2 class="guide__h2" id="kurulum-baslik">3 adımda kur ve ilk analizini al</h2>
+      <div class="guide-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg><p>Gerekenler: <strong>Claude Code</strong> (ücretli Claude aboneliğiyle), <strong>Git</strong> (Windows'ta <a class="guide__link" href="https://git-scm.com/downloads" target="_blank" rel="noopener noreferrer">Git for Windows</a>) ve <strong>Python 3.10+</strong>. Hangisinin kurulu olduğunu bilmiyorsan dert etme: kurulum mesajı Claude'a önce bunları kontrol etmesini söylüyor.</p></div>
 
-    <section class="article__section" aria-labelledby="kurulum">
-      <h2 id="kurulum">1. Yol (en kolayı): Kurulumu Claude Code'a yaptır</h2>
-      <p>Claude Code'u aç, aşağıdaki mesajı olduğu gibi kopyalayıp gönder:</p>
-
-      <div class="code-block">
-        <button class="code-block__copy" type="button" data-copy-target="install-prompt" aria-label="Kurulum mesajını kopyala">Kopyala</button>
-        <pre class="code-block__pre" id="install-prompt">Şu GitHub deposundaki GEO skill'ini kurmak istiyorum:
+      <ol class="guide-steps">
+        <li class="guide-step">
+          <h3 class="guide-step__title">Kurulum mesajını Claude Code'a gönder <span class="guide-tag">En kolayı</span></h3>
+          <p class="guide-step__text">Claude Code'u aç, bu mesajı olduğu gibi yapıştır. Claude her adımı anlatır ve izin ister.</p>
+          <div class="code-block">
+            <div class="code-block__bar">
+              <span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span>
+              <span class="code-block__label">kurulum-mesaji.txt</span>
+              <button class="code-block__copy" type="button" data-copy-target="install-prompt" aria-label="Kurulum mesajını kopyala">Kopyala</button>
+            </div>
+            <pre class="code-block__pre" id="install-prompt">Şu GitHub deposundaki GEO skill'ini kurmak istiyorum:
 https://github.com/zubair-trabzada/geo-seo-claude
 
 Lütfen:
@@ -168,78 +202,75 @@ Lütfen:
 3. Windows'taysam kurulumu Git Bash ile install-win.sh üzerinden yap; Mac/Linux'taysam install.sh kullan.
 4. Hiçbir şifre, API anahtarı veya token isteme ve ekrana yazma.
 5. Kurulum bitince /geo komutunun çalıştığını doğrula ve ilk olarak ne yazmam gerektiğini söyle.</pre>
-      </div>
-
-      <p>Claude her adımı sana açıklayacak ve izin isteyecek. Kurulum bitince Claude Code'u kapatıp yeniden aç.</p>
+          </div>
+        </li>
+        <li class="guide-step">
+          <h3 class="guide-step__title">Ya da komutla kendin kur</h3>
+          <p class="guide-step__text">Windows'ta <strong>Git Bash</strong> ile (PowerShell değil):</p>
+          <div class="code-block">
+            <div class="code-block__bar">
+              <span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span>
+              <span class="code-block__label">git-bash</span>
+              <button class="code-block__copy" type="button" data-copy-target="cmd-win" aria-label="Windows komutunu kopyala">Kopyala</button>
+            </div>
+            <pre class="code-block__pre" id="cmd-win">curl -fsSL https://raw.githubusercontent.com/zubair-trabzada/geo-seo-claude/main/install-win.sh | bash</pre>
+          </div>
+          <p class="guide-step__text">Mac / Linux'ta Terminal ile:</p>
+          <div class="code-block">
+            <div class="code-block__bar">
+              <span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span>
+              <span class="code-block__label">terminal</span>
+              <button class="code-block__copy" type="button" data-copy-target="cmd-mac" aria-label="Mac komutunu kopyala">Kopyala</button>
+            </div>
+            <pre class="code-block__pre" id="cmd-mac">curl -fsSL https://raw.githubusercontent.com/zubair-trabzada/geo-seo-claude/main/install.sh | bash</pre>
+          </div>
+          <p class="guide-step__text">Kurulum, Python paketlerini sadece skill'e ait ayrı bir ortama (<code>~/.claude/skills/geo/.venv</code>) koyar; diğer Python kurulumlarına dokunmaz.</p>
+        </li>
+        <li class="guide-step">
+          <h3 class="guide-step__title">Claude Code'u yeniden aç ve ilk analizi çalıştır</h3>
+          <p class="guide-step__text">Adresi kendi sitenle değiştir. Yaklaşık bir dakikada görünürlük özetini alırsın:</p>
+          <div class="code-block">
+            <div class="code-block__bar">
+              <span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span>
+              <span class="code-block__label">claude-code</span>
+              <button class="code-block__copy" type="button" data-copy-target="cmd-quick" aria-label="İlk analiz komutunu kopyala">Kopyala</button>
+            </div>
+            <pre class="code-block__pre" id="cmd-quick">/geo quick https://siten.com</pre>
+          </div>
+        </li>
+      </ol>
     </section>
 
-    <section class="article__section" aria-labelledby="manuel">
-      <h2 id="manuel">2. Yol: Komutlarla kendin kur</h2>
-      <h3 class="article__subtitle">Windows (Git Bash ile; PowerShell değil)</h3>
-      <div class="code-block">
-        <button class="code-block__copy" type="button" data-copy-target="cmd-win" aria-label="Windows komutunu kopyala">Kopyala</button>
-        <pre class="code-block__pre" id="cmd-win">curl -fsSL https://raw.githubusercontent.com/zubair-trabzada/geo-seo-claude/main/install-win.sh | bash</pre>
-      </div>
-
-      <h3 class="article__subtitle">Mac / Linux (Terminal)</h3>
-      <div class="code-block">
-        <button class="code-block__copy" type="button" data-copy-target="cmd-mac" aria-label="Mac komutunu kopyala">Kopyala</button>
-        <pre class="code-block__pre" id="cmd-mac">curl -fsSL https://raw.githubusercontent.com/zubair-trabzada/geo-seo-claude/main/install.sh | bash</pre>
-      </div>
-      <p class="article__note">Kurulum, Python paketlerini sadece skill'e ait ayrı bir ortama (<code>~/.claude/skills/geo/.venv</code>) koyar; bilgisayarındaki diğer Python kurulumlarına dokunmaz.</p>
+    <section class="guide__section" aria-labelledby="komutlar">
+      <span class="guide__eyebrow">Komutlar</span>
+      <h2 class="guide__h2" id="komutlar">En çok kullanacağın komutlar</h2>
+      <ul class="guide-tasks">
+        <li class="guide-task"><span class="guide-task__prompt">60 saniyelik görünürlük özeti</span><code class="guide-task__agent">/geo quick</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">Tam GEO + SEO denetimi ve 0–100 puan</span><code class="guide-task__agent">/geo audit</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">İçeriğin yapay zekâ tarafından alıntılanma puanı</span><code class="guide-task__agent">/geo citability</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">Yapay zekâ botlarının siteye erişimi (robots.txt)</span><code class="guide-task__agent">/geo crawlers</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">llms.txt kontrolü veya oluşturma</span><code class="guide-task__agent">/geo llmstxt</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">Müşteriye verilecek PDF rapor</span><code class="guide-task__agent">/geo report-pdf</code></li>
+      </ul>
     </section>
 
-    <section class="article__section" aria-labelledby="ilk-analiz">
-      <h2 id="ilk-analiz">İlk analizini çalıştır</h2>
-      <p>Claude Code'a şunu yaz (adresi kendi sitenle değiştir):</p>
-      <div class="code-block">
-        <button class="code-block__copy" type="button" data-copy-target="cmd-quick" aria-label="İlk analiz komutunu kopyala">Kopyala</button>
-        <pre class="code-block__pre" id="cmd-quick">/geo quick https://siten.com</pre>
-      </div>
-      <p>Yaklaşık bir dakikada görünürlük özetini alırsın. Tam rapor için <code>/geo audit https://siten.com</code> kullan.</p>
-
-      <div class="table-wrap">
-        <table class="article__table">
-          <caption>En çok kullanacağın komutlar</caption>
-          <thead>
-            <tr><th scope="col">Komut</th><th scope="col">Ne yapar?</th></tr>
-          </thead>
-          <tbody>
-            <tr><td><code>/geo quick</code></td><td>60 saniyelik görünürlük özeti</td></tr>
-            <tr><td><code>/geo audit</code></td><td>Tam GEO + SEO denetimi ve 0–100 puan</td></tr>
-            <tr><td><code>/geo citability</code></td><td>İçeriğin yapay zekâ tarafından alıntılanma puanı</td></tr>
-            <tr><td><code>/geo crawlers</code></td><td>Yapay zekâ botlarının siteye erişimi (robots.txt)</td></tr>
-            <tr><td><code>/geo llmstxt</code></td><td>llms.txt kontrolü veya oluşturma</td></tr>
-            <tr><td><code>/geo schema</code></td><td>Yapılandırılmış veri analizi ve üretimi</td></tr>
-            <tr><td><code>/geo report-pdf</code></td><td>Müşteriye verilecek PDF rapor</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    <section class="article__section" aria-labelledby="sss">
-      <h2 id="sss">Sık sorulan sorular</h2>
-      <div class="article__faq">
-        <h3 class="article__subtitle">GEO skill ücretli mi?</h3>
-        <p>Skill ücretsiz ve MIT lisanslı açık kaynak. Çalıştırmak için Claude Code gerekiyor; o da ücretli bir Claude aboneliğiyle kullanılıyor.</p>
-
-        <h3 class="article__subtitle">Windows'ta çalışır mı?</h3>
-        <p>Evet. Kurulum Git Bash üzerinden yapılır; PowerShell veya Komut İstemi kullanma. Kurulumu Claude Code'a yaptırırsan bunu senin yerine o ayarlar.</p>
-
-        <h3 class="article__subtitle">Kendi sitem yoksa ne işime yarar?</h3>
-        <p>Rakiplerinin ya da müşterilerinin sitelerini analiz edebilirsin. Ajanslar için <code>/geo report</code> ve <code>/geo proposal</code> komutları rapor ve teklif taslağı üretir.</p>
-
-        <h3 class="article__subtitle">Nasıl kaldırırım?</h3>
-        <p>Depodaki <code>uninstall.sh</code> betiği skill'i ve kendi Python ortamını kaldırır. Claude Code'a "GEO skill'ini kaldır" demen de yeterli.</p>
+    <section class="guide__section" aria-labelledby="sss">
+      <span class="guide__eyebrow">SSS</span>
+      <h2 class="guide__h2" id="sss">Sık sorulan sorular</h2>
+      <div class="guide-faq">
+        <details class="guide-faq__item"><summary class="guide-faq__q">GEO skill ücretli mi?</summary><p class="guide-faq__a">Skill ücretsiz ve MIT lisanslı açık kaynak. Çalıştırmak için Claude Code gerekiyor; o da ücretli bir Claude aboneliğiyle kullanılıyor.</p></details>
+        <details class="guide-faq__item"><summary class="guide-faq__q">Windows'ta çalışır mı?</summary><p class="guide-faq__a">Evet. Kurulum Git Bash üzerinden yapılır; PowerShell veya Komut İstemi kullanma. Kurulumu Claude Code'a yaptırırsan bunu senin yerine o ayarlar.</p></details>
+        <details class="guide-faq__item"><summary class="guide-faq__q">Kendi sitem yoksa ne işime yarar?</summary><p class="guide-faq__a">Rakiplerinin ya da müşterilerinin sitelerini analiz edebilirsin. Ajanlar için <code>/geo report</code> ve <code>/geo proposal</code> komutları rapor ve teklif taslağı üretir.</p></details>
+        <details class="guide-faq__item"><summary class="guide-faq__q">Nasıl kaldırırım?</summary><p class="guide-faq__a">Depodaki <code>uninstall.sh</code> betiği skill'i ve kendi Python ortamını kaldırır. Claude Code'a “GEO skill'ini kaldır” demen de yeterli.</p></details>
       </div>
     </section>
 
-    <aside class="article__cta" aria-labelledby="cta-title">
-      <h2 id="cta-title">Analizi senin yerine yapmamı ister misin?</h2>
-      <p>Sitenin yapay zekâ aramalarındaki görünürlüğünü ölçüp neyi düzeltmen gerektiğini sade bir dille anlatayım.</p>
-      <div class="article__cta-actions">
-        <a class="btn btn--primary" href="https://wa.me/905356134528?text=Merhaba%20Faruk%2C%20GEO%20skill%20rehberinden%20ula%C5%9F%C4%B1yorum." target="_blank" rel="noopener noreferrer">WhatsApp'tan yaz</a>
-        <a class="btn btn--ghost" href="https://www.instagram.com/faarukkahya/" target="_blank" rel="noopener noreferrer">Instagram'da takip et</a>
+    <aside class="guide-cta" aria-labelledby="cta-title">
+      <h2 class="guide-cta__title" id="cta-title">Analizi senin yerine yapmamı ister misin?</h2>
+      <p class="guide-cta__text">Sitenin yapay zekâ aramalarındaki görünürlüğünü ölçüp neyi düzeltmen gerektiğini sade bir dille anlatayım.</p>
+      <div class="guide-hero__actions">
+        <a class="guide-btn guide-btn--primary" href="https://wa.me/905356134528?text=Merhaba%20Faruk%2C%20GEO%20skill%20rehberinden%20ula%C5%9F%C4%B1yorum." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5Z"/></svg> WhatsApp'tan yaz</a>
+        <a class="guide-btn guide-btn--ghost" href="https://www.instagram.com/faarukkahya/" target="_blank" rel="noopener noreferrer">Instagram'da takip et</a>
       </div>
     </aside>
 

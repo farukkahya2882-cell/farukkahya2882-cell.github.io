@@ -376,6 +376,10 @@
   color: var(--g-muted);
   font-size: 0.8rem;
   font-family: var(--g-mono);
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
 }
 
 .guide .code-block__copy {
