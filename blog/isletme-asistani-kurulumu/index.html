@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Small Business Kurulumu: İşletmene Ücretsiz Yapay Zekâ Asistanı (Kod Bilmeden) — Faruk Kahya</title>
+<meta name="description" content="Anthropic'in ücretsiz Small Business eklentisini Claude'a kod bilmeden kur: 44 hazır skill ile alacak takibi, müşteri yanıtı, haftalık rapor ve iş ilanı. Adım adım Türkçe rehber.">
+<link rel="canonical" href="https://farukkahya2882-cell.github.io/blog/isletme-asistani-kurulumu/">
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="https://farukkahya2882-cell.github.io/blog/isletme-asistani-kurulumu/">
+<meta property="og:title" content="İşletmene Ücretsiz Yapay Zekâ Asistanı: Claude Small Business">
+<meta property="og:description" content="Anthropic'in resmi, ücretsiz 44 skill'lik işletme eklentisini kod bilmeden kur.">
+<meta property="og:image" content="https://farukkahya2882-cell.github.io/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Faruk Kahya — Claude Small Business kurulum rehberi">
+<meta property="og:site_name" content="Faruk Kahya">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="İşletmene Ücretsiz Yapay Zekâ Asistanı: Claude Small Business">
+<meta name="twitter:description" content="Anthropic'in resmi, ücretsiz 44 skill'lik işletme eklentisini kod bilmeden kur.">
+<meta name="twitter:image" content="https://farukkahya2882-cell.github.io/assets/og-image.jpg">
+
+<meta name="theme-color" content="#0a0a0a">
+<link rel="stylesheet" href="../../css/style.css">
+<link rel="stylesheet" href="../../css/guide.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://farukkahya2882-cell.github.io/blog/isletme-asistani-kurulumu/#article",
+      "headline": "Claude Small Business Kurulumu: İşletmene Ücretsiz Yapay Zekâ Asistanı (Kod Bilmeden)",
+      "description": "Anthropic'in ücretsiz Small Business eklentisini Claude'a kod bilmeden kurma rehberi.",
+      "inLanguage": "tr",
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-15",
+      "mainEntityOfPage": "https://farukkahya2882-cell.github.io/blog/isletme-asistani-kurulumu/",
+      "image": "https://farukkahya2882-cell.github.io/assets/og-image.jpg",
+      "author": { "@id": "https://farukkahya2882-cell.github.io/#faruk" },
+      "publisher": { "@id": "https://farukkahya2882-cell.github.io/#faruk" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://farukkahya2882-cell.github.io/#faruk",
+      "name": "Faruk Kahya",
+      "jobTitle": "SEO & GEO ve AI Agent Uzmanı",
+      "url": "https://farukkahya2882-cell.github.io/",
+      "sameAs": [
+        "https://www.linkedin.com/in/faruk-kahya-54ab56214/",
+        "https://www.instagram.com/faarukkahya/"
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "name": "Claude'a Small Business eklentisini kurma",
+      "inLanguage": "tr",
+      "step": [
+        { "@type": "HowToStep", "position": 1, "name": "Claude'u aç", "text": "Ücretli bir Claude aboneliğiyle Claude masaüstü uygulamasını (Cowork) ya da Claude Code'u aç." },
+        { "@type": "HowToStep", "position": 2, "name": "Eklentiyi kur", "text": "Cowork'te eklenti listesinden Small Business'ı kur ya da Claude Code'a sayfadaki hazır kurulum mesajını yapıştır." },
+        { "@type": "HowToStep", "position": 3, "name": "Kurulum sohbetini başlat", "text": "Claude'a 'beni başlat' (get me started) de; işletmeni tanır, araçlarını bağlar ve ilk görevi birlikte yaparsınız." }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Small Business eklentisi ücretli mi?", "acceptedAnswer": { "@type": "Answer", "text": "Eklenti ücretsiz ve Apache 2.0 lisanslı açık kaynaktır. Kullanmak için ücretli bir Claude aboneliği gerekir." } },
+        { "@type": "Question", "name": "Türkçe çalışıyor mu?", "acceptedAnswer": { "@type": "Answer", "text": "Eklentinin talimatları İngilizce ama Claude'a Türkçe yazarsan Türkçe cevap verir. Vergi ve bordro gibi bazı skill'ler ABD kurallarına göre yazılmıştır; bunları Türkiye için muhasebecinle kontrol et." } },
+        { "@type": "Question", "name": "Benden habersiz mesaj gönderir veya ödeme yapar mı?", "acceptedAnswer": { "@type": "Answer", "text": "Hayır. Her skill işlem yapmadan önce durur ve onayını ister; sen onaylamadan hiçbir şey gönderilmez, paylaşılmaz veya ödenmez." } },
+        { "@type": "Question", "name": "Nasıl kaldırırım?", "acceptedAnswer": { "@type": "Answer", "text": "Claude Code'da '/plugin uninstall small-business@knowledge-work-plugins' yazman ya da Claude'a 'Small Business eklentisini kaldır' demen yeterli; Cowork'te eklenti listesinden kaldırabilirsin." } }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="guide-page">
+
+<a class="skip-link" href="#main">İçeriğe geç</a>
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="site-header__logo" href="../../">FK</a>
+    <button class="nav-toggle" type="button" id="nav-toggle"
+            aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç">
+      <span class="nav-toggle__bars" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Ana menü">
+      <ul class="site-nav__list">
+        <li><a href="../../#hizmetler">Hizmetler</a></li>
+        <li><a href="../../#hakkimda">Hakkımda</a></li>
+        <li><a href="../../#sss">SSS</a></li>
+        <li><a href="../../#iletisim">İletişim</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <article class="guide container">
+
+    <header class="guide-hero">
+      <span class="guide__eyebrow">Ücretsiz rehber · 5 dakikada kurulum</span>
+      <h1 class="guide-hero__title">İşletmene ücretsiz <span class="guide-hero__accent">yapay zekâ asistanı</span>: Claude Small Business</h1>
+      <p class="guide-hero__lead">Reel'in altına ESNAF yazıp buraya geldiysen doğru yerdesin. Claude'u yapan Anthropic, küçük işletmeler için resmi ve ücretsiz bir eklenti yayınladı. Alacak takibinden müşteri yanıtına, haftalık rapordan iş ilanına kadar işleri düz Türkçeyle yaptırıyorsun.</p>
+      <div class="guide-hero__stats">
+        <div class="guide-stat"><span class="guide-stat__value">44</span><span class="guide-stat__label">hazır skill</span></div>
+        <div class="guide-stat"><span class="guide-stat__value">38K★</span><span class="guide-stat__label">GitHub yıldızı</span></div>
+        <div class="guide-stat"><span class="guide-stat__value">₺0</span><span class="guide-stat__label">Apache 2.0 lisans</span></div>
+      </div>
+      <div class="guide-hero__actions">
+        <a class="guide-btn guide-btn--primary" href="#kurulum">Kuruluma geç <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+        <a class="guide-btn guide-btn--ghost" href="https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg> GitHub'da gör</a>
+      </div>
+      <p class="guide-hero__meta">Faruk Kahya · <time datetime="2026-12-15">15 Aralık 2026</time></p>
+    </header>
+
+    <aside class="guide-quick" aria-labelledby="kisa-cevap">
+      <h2 class="guide-quick__title" id="kisa-cevap">Kısa cevap</h2>
+      <ol class="guide-quick__list">
+        <li class="guide-quick__item"><div><strong>Eklentiyi kur</strong><span>Cowork'ten tek tık ya da Claude Code'a hazır mesaj.</span></div></li>
+        <li class="guide-quick__item"><div><strong>“Beni başlat” de</strong><span>Claude işletmeni 15 dakikada tanır.</span></div></li>
+        <li class="guide-quick__item"><div><strong>Derdini anlat</strong><span>“Bana kim borçlu?” demen yeterli.</span></div></li>
+      </ol>
+    </aside>
+
+    <section class="guide__section" aria-labelledby="neler">
+      <span class="guide__eyebrow">Neler yapıyor?</span>
+      <h2 class="guide__h2" id="neler">Tek eklenti, işletmenin her köşesi</h2>
+      <p class="guide__text"><strong>Small Business</strong>, Anthropic'in resmi <strong>knowledge-work-plugins</strong> deposundaki işletme eklentisi. İçinde finans, satış, pazarlama, müşteri ve personel için 44 skill var. Komut ezberlemen gerekmiyor: ne istediğini anlatıyorsun, doğru skill'i Claude seçiyor. İşletme sahibi için en kullanışlı dördü:</p>
+      <div class="guide-agents">
+        <article class="agent-card">
+          <div class="agent-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+          <h3 class="agent-card__name">Alacak takibi</h3>
+          <code class="agent-card__id">invoice-chase</code>
+          <p class="agent-card__desc">Kim ne kadar borçlu, kaç gündür ödemiyor; nazik hatırlatma mesajlarını yazar.</p>
+        </article>
+        <article class="agent-card">
+          <div class="agent-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5Z"/></svg></div>
+          <h3 class="agent-card__name">Yorum ve itibar</h3>
+          <code class="agent-card__id">review-reputation</code>
+          <p class="agent-card__desc">Müşteri yorumlarını özetler, kızgın müşteriye sakin ve çözüm odaklı cevap taslağı hazırlar.</p>
+        </article>
+        <article class="agent-card">
+          <div class="agent-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
+          <h3 class="agent-card__name">Pazartesi özeti</h3>
+          <code class="agent-card__id">monday-brief</code>
+          <p class="agent-card__desc">Haftaya başlarken satış, nakit ve bekleyen işleri tek sayfada önüne koyar.</p>
+        </article>
+        <article class="agent-card">
+          <div class="agent-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="7" r="4"/><path d="M3 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2M16 3.1a4 4 0 0 1 0 7.8M21 21v-2a4 4 0 0 0-3-3.9"/></svg></div>
+          <h3 class="agent-card__name">İş ilanı ve eleme</h3>
+          <code class="agent-card__id">job-post-builder</code>
+          <p class="agent-card__desc">İlan metnini yazar; <code>hiring-screener</code> ile gelen başvuruları ön elemeden geçirir.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="guide__section" id="kurulum" aria-labelledby="kurulum-baslik">
+      <span class="guide__eyebrow">Kurulum</span>
+      <h2 class="guide__h2" id="kurulum-baslik">3 adımda asistanını kur</h2>
+      <div class="guide-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg><p>Gereken tek şey <strong>ücretli bir Claude aboneliği</strong>. Kod bilmiyorsan en kolayı Claude masaüstü uygulamasındaki <strong>Cowork</strong>: eklentiyi <a href="https://claude.com/plugins/" target="_blank" rel="noopener noreferrer">claude.com/plugins</a> sayfasından “Small Business” diye arayıp tek tıkla kurarsın. Claude Code kullanıyorsan aşağıdaki adımlar senin için.</p></div>
+
+      <ol class="guide-steps">
+        <li class="guide-step">
+          <h3 class="guide-step__title">Kurulum mesajını Claude Code'a gönder <span class="guide-tag">En kolayı</span></h3>
+          <p class="guide-step__text">Claude Code'u aç, bu mesajı olduğu gibi yapıştır. Claude her adımı anlatır ve izin ister.</p>
+          <div class="code-block">
+            <div class="code-block__bar">
+              <span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span>
+              <span class="code-block__label">kurulum-mesaji.txt</span>
+              <button class="code-block__copy" type="button" data-copy-target="install-prompt" aria-label="Kurulum mesajını kopyala">Kopyala</button>
+            </div>
+            <pre class="code-block__pre" id="install-prompt">Anthropic'in resmi Small Business eklentisini kurmak istiyorum:
+https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business
+
+Lütfen:
+1. Sadece small-business eklentisini kur (knowledge-work-plugins pazar yerinden).
+2. Hangi komutları çalıştıracağını bana söyle, onayımı almadan kurma.
+3. Hiçbir şifre, API anahtarı veya token isteme ve ekrana yazma.
+4. Kurulum bitince en kullanışlı 10 skill'i Türkçe açıklamalarıyla listele.
+5. Bundan sonra benimle hep Türkçe konuş.</pre>
+          </div>
+        </li>
+        <li class="guide-step">
+          <h3 class="guide-step__title">Ya da komutlarla kendin kur</h3>
+          <p class="guide-step__text">Claude Code'un içinde sırayla şunları yaz:</p>
+          <div class="code-block">
+            <div class="code-block__bar">
+              <span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span>
+              <span class="code-block__label">claude-code</span>
+              <button class="code-block__copy" type="button" data-copy-target="cmd-plugin" aria-label="Eklenti komutlarını kopyala">Kopyala</button>
+            </div>
+            <pre class="code-block__pre" id="cmd-plugin">/plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install small-business@knowledge-work-plugins</pre>
+          </div>
+        </li>
+        <li class="guide-step">
+          <h3 class="guide-step__title">Claude'u yeniden aç ve “beni başlat” de</h3>
+          <p class="guide-step__text">Eklentinin kurulum sohbeti işletmeni tanır, istersen e-posta veya muhasebe aracını bağlar ve ilk işi birlikte yaparsınız. Bağlantı zorunlu değil; Excel/CSV dosyası ya da kopyaladığın bir e-postayla da çalışır.</p>
+          <div class="code-block">
+            <div class="code-block__bar">
+              <span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span>
+              <span class="code-block__label">ilk-mesaj.txt</span>
+              <button class="code-block__copy" type="button" data-copy-target="cmd-gorev" aria-label="İlk mesajı kopyala">Kopyala</button>
+            </div>
+            <pre class="code-block__pre" id="cmd-gorev">Beni başlat (get me started). İstanbul'da bir kuaför salonum var, 4 çalışanım var. Bana Türkçe konuş. İlk olarak ekte gönderdiğim fatura listesine bakıp bana kimin ne kadar borçlu olduğunu söyle ve her biri için nazik bir WhatsApp hatırlatma mesajı taslağı yaz.</pre>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="guide__section" aria-labelledby="gorevler">
+      <span class="guide__eyebrow">Fikirler</span>
+      <h2 class="guide__h2" id="gorevler">Asistanına söyleyebileceklerin</h2>
+      <ul class="guide-tasks">
+        <li class="guide-task"><span class="guide-task__prompt">“Bana kim borçlu? Hatırlatma mesajlarını hazırla”</span><code class="guide-task__agent">invoice-chase</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">“Bir müşteri Google'da kızgın yorum yazdı, cevap taslağı yaz”</span><code class="guide-task__agent">review-reputation</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">“Uzun süredir gelmeyen müşterilerimi geri kazanmak için mesaj yaz”</span><code class="guide-task__agent">reactivate</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">“Bu hafta Instagram'da ne paylaşayım? Metinleri de yaz”</span><code class="guide-task__agent">social-content-engine</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">“Kasiyer arıyorum, iş ilanı hazırla”</span><code class="guide-task__agent">job-post-builder</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">“Bu sözleşmede dikkat etmem gereken maddeler var mı?”</span><code class="guide-task__agent">contract-review</code></li>
+      </ul>
+    </section>
+
+    <section class="guide__section" aria-labelledby="sss">
+      <span class="guide__eyebrow">SSS</span>
+      <h2 class="guide__h2" id="sss">Sık sorulan sorular</h2>
+      <div class="guide-faq">
+        <details class="guide-faq__item"><summary class="guide-faq__q">Small Business eklentisi ücretli mi?</summary><p class="guide-faq__a">Eklenti ücretsiz ve Apache 2.0 lisanslı açık kaynak. Kullanmak için ücretli bir Claude aboneliği gerekiyor.</p></details>
+        <details class="guide-faq__item"><summary class="guide-faq__q">Türkçe çalışıyor mu?</summary><p class="guide-faq__a">Eklentinin talimatları İngilizce ama Claude'a Türkçe yazarsan Türkçe cevap verir. Vergi ve bordro gibi bazı skill'ler ABD kurallarına göre yazılmış; bunları Türkiye için mutlaka muhasebecinle kontrol et.</p></details>
+        <details class="guide-faq__item"><summary class="guide-faq__q">Benden habersiz mesaj gönderir veya ödeme yapar mı?</summary><p class="guide-faq__a">Hayır. Her skill işlem yapmadan önce durur ve onayını ister; sen “evet” demeden hiçbir şey gönderilmez, paylaşılmaz veya ödenmez. Rakam okuyamadığında uydurmaz, “okunamadı” der.</p></details>
+        <details class="guide-faq__item"><summary class="guide-faq__q">Muhasebecimin veya avukatımın yerini tutar mı?</summary><p class="guide-faq__a">Hayır. Taslak hazırlar, düzenler ve hızlandırır; mali, hukuki ve İK kararlarında son sözü sen ve uzmanın verirsiniz.</p></details>
+        <details class="guide-faq__item"><summary class="guide-faq__q">Nasıl kaldırırım?</summary><p class="guide-faq__a">Claude Code'da <code>/plugin uninstall small-business@knowledge-work-plugins</code> yaz ya da Claude'a “Small Business eklentisini kaldır” de. Cowork'te eklenti listesinden kaldırabilirsin.</p></details>
+      </div>
+    </section>
+
+    <aside class="guide-cta" aria-labelledby="cta-title">
+      <h2 class="guide-cta__title" id="cta-title">İşletmene özel bir AI agent mı istiyorsun?</h2>
+      <p class="guide-cta__text">Tekrar eden işlerini devralacak, kendi sürecine göre çalışan bir yapay zekâ ajanı kuralım.</p>
+      <div class="guide-hero__actions">
+        <a class="guide-btn guide-btn--primary" href="https://wa.me/905356134528?text=Merhaba%20Faruk%2C%20i%C5%9Fletme%20asistan%C4%B1%20rehberinden%20ula%C5%9F%C4%B1yorum." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5Z"/></svg> WhatsApp'tan yaz</a>
+        <a class="guide-btn guide-btn--ghost" href="https://www.instagram.com/faarukkahya/" target="_blank" rel="noopener noreferrer">Instagram'da takip et</a>
+      </div>
+    </aside>
+
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <p>&copy; <span id="year">2026</span> Faruk Kahya. Tüm hakları saklıdır.</p>
+  </div>
+</footer>
+
+<script src="../../js/main.js" defer></script>
+</body>
+</html>
