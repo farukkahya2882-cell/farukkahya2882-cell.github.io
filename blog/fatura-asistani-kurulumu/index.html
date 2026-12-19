@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Invoice Organizer Kurulumu: Ücretsiz Fatura Düzenleme Ajanı (Kod Bilmeden) — Faruk Kahya</title>
+<meta name="description" content="Claude'a ücretsiz Invoice Organizer skill'ini kod bilmeden kur: karışık PDF ve fiş fotoğraflarını okur, tarih-firma-tutara göre adlandırır, klasörler ve muhasebeciye liste çıkarır. Adım adım Türkçe rehber.">
+<link rel="canonical" href="https://farukkahya2882-cell.github.io/blog/fatura-asistani-kurulumu/">
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="https://farukkahya2882-cell.github.io/blog/fatura-asistani-kurulumu/">
+<meta property="og:title" content="Ay sonu fatura kâbusu mu? Claude Fatura Düzenleme Ajanı">
+<meta property="og:description" content="Ücretsiz Invoice Organizer skill'ini kod bilmeden kur; faturaların muhasebeciye hazır olsun.">
+<meta property="og:image" content="https://farukkahya2882-cell.github.io/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Faruk Kahya — Claude Invoice Organizer fatura düzenleme ajanı kurulum rehberi">
+<meta property="og:site_name" content="Faruk Kahya">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ay sonu fatura kâbusu mu? Claude Fatura Düzenleme Ajanı">
+<meta name="twitter:description" content="Ücretsiz Invoice Organizer skill'ini kod bilmeden kur; faturaların muhasebeciye hazır olsun.">
+<meta name="twitter:image" content="https://farukkahya2882-cell.github.io/assets/og-image.jpg">
+
+<meta name="theme-color" content="#0a0a0a">
+<link rel="stylesheet" href="../../css/style.css">
+<link rel="stylesheet" href="../../css/guide.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://farukkahya2882-cell.github.io/blog/fatura-asistani-kurulumu/#article",
+      "headline": "Claude Invoice Organizer Kurulumu: Ücretsiz Fatura Düzenleme Ajanı (Kod Bilmeden)",
+      "description": "Ücretsiz Invoice Organizer skill'ini Claude'a kod bilmeden kurma rehberi.",
+      "inLanguage": "tr",
+      "datePublished": "2026-12-20",
+      "dateModified": "2026-12-20",
+      "mainEntityOfPage": "https://farukkahya2882-cell.github.io/blog/fatura-asistani-kurulumu/",
+      "image": "https://farukkahya2882-cell.github.io/assets/og-image.jpg",
+      "author": { "@id": "https://farukkahya2882-cell.github.io/#faruk" },
+      "publisher": { "@id": "https://farukkahya2882-cell.github.io/#faruk" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://farukkahya2882-cell.github.io/#faruk",
+      "name": "Faruk Kahya",
+      "jobTitle": "SEO & GEO ve AI Agent Uzmanı",
+      "url": "https://farukkahya2882-cell.github.io/",
+      "sameAs": [
+        "https://www.linkedin.com/in/faruk-kahya-54ab56214/",
+        "https://www.instagram.com/faarukkahya/"
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "name": "Claude'a Invoice Organizer skill'ini kurma",
+      "inLanguage": "tr",
+      "step": [
+        { "@type": "HowToStep", "position": 1, "name": "Claude Code'u aç", "text": "Ücretli bir Claude aboneliğiyle Claude Code'u aç." },
+        { "@type": "HowToStep", "position": 2, "name": "Skill'i kur", "text": "Sayfadaki hazır kurulum mesajını Claude Code'a yapıştır; invoice-organizer skill'ini kişisel skill klasörüne kopyalar." },
+        { "@type": "HowToStep", "position": 3, "name": "Fatura klasörünü ver", "text": "Faturaların durduğu klasörü göster; Claude her dosyayı okur, adlandırır, klasörler ve muhasebeci için liste çıkarır." }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Invoice Organizer ücretli mi?", "acceptedAnswer": { "@type": "Answer", "text": "Skill ücretsiz ve açık kaynaktır (ComposioHQ/awesome-claude-skills, Apache 2.0). Kullanmak için ücretli bir Claude aboneliği gerekir." } },
+        { "@type": "Question", "name": "Orijinal faturalarım silinir mi?", "acceptedAnswer": { "@type": "Answer", "text": "Hayır. Skill orijinalleri korur ve düzenlenmiş kopyalarla çalışır. Yine de ilk denemeden önce klasörün bir yedeğini al." } },
+        { "@type": "Question", "name": "e-Fatura ve fiş fotoğraflarını okur mu?", "acceptedAnswer": { "@type": "Answer", "text": "Evet. PDF e-Fatura/e-Arşiv, fiş fotoğrafı (JPG, PNG) ve ekran görüntülerini okur; okuyamadığı dosyaları kontrol etmen için ayrıca listeler." } },
+        { "@type": "Question", "name": "Muhasebecinin yerini tutar mı?", "acceptedAnswer": { "@type": "Answer", "text": "Hayır. Evrak düzenleme ve liste çıkarma işini hızlandırır; vergi ve KDV kararlarını muhasebecin verir." } }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="guide-page">
+
+<a class="skip-link" href="#main">İçeriğe geç</a>
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="site-header__logo" href="../../">FK</a>
+    <button class="nav-toggle" type="button" id="nav-toggle"
+            aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç">
+      <span class="nav-toggle__bars" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Ana menü">
+      <ul class="site-nav__list">
+        <li><a href="../../#hizmetler">Hizmetler</a></li>
+        <li><a href="../../#hakkimda">Hakkımda</a></li>
+        <li><a href="../../#sss">SSS</a></li>
+        <li><a href="../../#iletisim">İletişim</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <article class="guide container">
+
+    <header class="guide-hero">
+      <span class="guide__eyebrow">Ücretsiz rehber · 5 dakikada kurulum</span>
+      <h1 class="guide-hero__title">Ay sonu fatura kâbusu mu? <span class="guide-hero__accent">Claude fatura düzenleme ajanı</span></h1>
+      <p class="guide-hero__lead">Reel'in altına FATURA yazıp buraya geldiysen doğru yerdesin. Invoice Organizer, Claude'a kurduğun ücretsiz bir skill: karışık klasördeki PDF faturaları, fiş fotoğraflarını ve ekran görüntülerini tek tek okuyor; tarih, firma ve tutarı çıkarıyor, dosyaları düzgün adlandırıyor, aylara ve gider türüne göre klasörlüyor, muhasebecine gönderebileceğin listeyi hazırlıyor.</p>
+      <div class="guide-hero__stats">
+        <div class="guide-stat"><span class="guide-stat__value">82K★</span><span class="guide-stat__label">koleksiyonun yıldızı</span></div>
+        <div class="guide-stat"><span class="guide-stat__value">5 dk</span><span class="guide-stat__label">kurulum süresi</span></div>
+        <div class="guide-stat"><span class="guide-stat__value">₺0</span><span class="guide-stat__label">Apache 2.0 lisans</span></div>
+      </div>
+      <div class="guide-hero__actions">
+        <a class="guide-btn guide-btn--primary" href="#kurulum">Kuruluma geç <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+        <a class="guide-btn guide-btn--ghost" href="https://github.com/ComposioHQ/awesome-claude-skills/tree/master/invoice-organizer" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg> GitHub'da gör</a>
+      </div>
+      <p class="guide-hero__meta">Faruk Kahya · <time datetime="2026-12-20">20 Aralık 2026</time></p>
+    </header>
+
+    <aside class="guide-quick" aria-labelledby="kisa-cevap">
+      <h2 class="guide-quick__title" id="kisa-cevap">Kısa cevap</h2>
+      <ol class="guide-quick__list">
+        <li class="guide-quick__item"><div><strong>Skill'i kur</strong><span>Claude Code'a hazır mesajı yapıştır, gerisini o yapar.</span></div></li>
+        <li class="guide-quick__item"><div><strong>Fatura klasörünü göster</strong><span>PDF, fotoğraf, ekran görüntüsü; ne varsa.</span></div></li>
+        <li class="guide-quick__item"><div><strong>Listeyi muhasebecine gönder</strong><span>Düzenli klasörler + tek dosyada tüm faturalar.</span></div></li>
+      </ol>
+    </aside>
+
+    <section class="guide__section" aria-labelledby="neler">
+      <span class="guide__eyebrow">Neler yapıyor?</span>
+      <h2 class="guide__h2" id="neler">Evrak işini senin yerine yapan asistan</h2>
+      <p class="guide__text"><strong>Invoice Organizer</strong>, GitHub'da 82 bin yıldızlı <strong>ComposioHQ/awesome-claude-skills</strong> koleksiyonundaki fatura düzenleme skill'i. Bir muhasebe programına bağlaman gerekmiyor: faturaların bilgisayarında bir klasörde durması yeterli. Yaptığı dört iş:</p>
+      <div class="guide-agents">
+        <article class="agent-card">
+          <div class="agent-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 13h6M9 17h4"/></svg></div>
+          <h3 class="agent-card__name">Faturayı okur</h3>
+          <code class="agent-card__id">PDF · JPG · PNG</code>
+          <p class="agent-card__desc">e-Fatura PDF'i, fiş fotoğrafı ya da ekran görüntüsü fark etmez; firma, tarih, fatura no ve tutarı çıkarır.</p>
+        </article>
+        <article class="agent-card">
+          <div class="agent-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg></div>
+          <h3 class="agent-card__name">Düzgün adlandırır</h3>
+          <code class="agent-card__id">2026-12-03 Firma - Hizmet</code>
+          <p class="agent-card__desc">“IMG_4821.jpg” gibi anlamsız isimleri tarih + firma + hizmet düzeninde, hep aynı formatta yeniden adlandırır.</p>
+        </article>
+        <article class="agent-card">
+          <div class="agent-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h6l2 2h10v11H3z"/></svg></div>
+          <h3 class="agent-card__name">Klasörler</h3>
+          <code class="agent-card__id">ay · firma · gider türü</code>
+          <p class="agent-card__desc">Aylara, firmaya ya da kira, yakıt, yazılım gibi gider türlerine göre klasörlere ayırır.</p>
+        </article>
+        <article class="agent-card">
+          <div class="agent-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M4 10h16M10 4v16"/></svg></div>
+          <h3 class="agent-card__name">Muhasebeci listesi</h3>
+          <code class="agent-card__id">CSV / Excel</code>
+          <p class="agent-card__desc">Tüm faturaların tarih, firma, tutar bilgisini tek tabloda toplar; muhasebecine tek dosya gönderirsin.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="guide__section" id="kurulum" aria-labelledby="kurulum-baslik">
+      <span class="guide__eyebrow">Kurulum</span>
+      <h2 class="guide__h2" id="kurulum-baslik">3 adımda fatura ajanını kur</h2>
+      <div class="guide-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg><p>Gereken tek şey <strong>ücretli bir Claude aboneliği</strong> ve dosyalarını okuyabilmesi için <strong>Claude Code</strong>. Bu skill bir eklenti mağazasında değil; GitHub'daki <code>invoice-organizer</code> klasörünü bilgisayarındaki kişisel skill klasörüne (<code>~/.claude/skills/</code>) koymak yeterli. Aşağıdaki mesaj bunu senin yerine yaptırır.</p></div>
+
+      <ol class="guide-steps">
+        <li class="guide-step">
+          <h3 class="guide-step__title">Kurulum mesajını Claude Code'a gönder <span class="guide-tag">En kolayı</span></h3>
+          <p class="guide-step__text">Claude Code'u aç, bu mesajı olduğu gibi yapıştır. Claude her adımı anlatır ve izin ister.</p>
+          <div class="code-block">
+            <div class="code-block__bar">
+              <span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span>
+              <span class="code-block__label">kurulum-mesaji.txt</span>
+              <button class="code-block__copy" type="button" data-copy-target="install-prompt" aria-label="Kurulum mesajını kopyala">Kopyala</button>
+            </div>
+            <pre class="code-block__pre" id="install-prompt">Invoice Organizer skill'ini kurmak istiyorum:
+https://github.com/ComposioHQ/awesome-claude-skills/tree/master/invoice-organizer
+
+Lütfen:
+1. Bu klasördeki SKILL.md dosyasını indirip kişisel skill klasörüme (~/.claude/skills/invoice-organizer/) koy. Sadece bu skill'i kur, deponun geri kalanını kurma.
+2. Hangi komutları çalıştıracağını bana söyle, onayımı almadan çalıştırma.
+3. Hiçbir şifre, API anahtarı veya token isteme ve ekrana yazma.
+4. Kurulum bitince skill'in yüklendiğini kontrol et ve küçük bir işletme sahibi olarak nasıl kullanacağımı Türkçe ve kısaca anlat.
+5. Bundan sonra benimle hep Türkçe konuş.</pre>
+          </div>
+        </li>
+        <li class="guide-step">
+          <h3 class="guide-step__title">Ya da komutlarla kendin kur</h3>
+          <p class="guide-step__text">Mac ya da Linux terminalinde sırayla çalıştır (Windows'ta 1. adımdaki mesajı kullanmak daha kolay):</p>
+          <div class="code-block">
+            <div class="code-block__bar">
+              <span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span>
+              <span class="code-block__label">terminal</span>
+              <button class="code-block__copy" type="button" data-copy-target="cmd-plugin" aria-label="Kurulum komutlarını kopyala">Kopyala</button>
+            </div>
+            <pre class="code-block__pre" id="cmd-plugin">mkdir -p ~/.claude/skills/invoice-organizer
+curl -L -o ~/.claude/skills/invoice-organizer/SKILL.md https://raw.githubusercontent.com/ComposioHQ/awesome-claude-skills/master/invoice-organizer/SKILL.md</pre>
+          </div>
+        </li>
+        <li class="guide-step">
+          <h3 class="guide-step__title">Claude Code'u yeniden aç ve fatura klasörünü ver</h3>
+          <p class="guide-step__text">Önce faturaların olduğu klasörün bir kopyasını al. Sonra Claude Code'u o klasörde aç ve şunu yaz:</p>
+          <div class="code-block">
+            <div class="code-block__bar">
+              <span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span>
+              <span class="code-block__label">ilk-mesaj.txt</span>
+              <button class="code-block__copy" type="button" data-copy-target="cmd-gorev" aria-label="İlk mesajı kopyala">Kopyala</button>
+            </div>
+            <pre class="code-block__pre" id="cmd-gorev">Bana Türkçe konuş. Bu klasörde aralık ayının faturaları ve fiş fotoğrafları var.
+1. Her dosyayı oku; tarih, firma, tutar ve ne için ödendiğini çıkar.
+2. Dosyaları "YYYY-AA-GG Firma - Hizmet" düzeninde yeniden adlandır.
+3. Gider türüne göre klasörle (kira, yakıt, yazılım, ofis, diğer).
+4. Muhasebecim için tüm faturaların listesini tarih, firma, tutar ve KDV sütunlarıyla bir CSV dosyasına yaz.
+Okuyamadığın dosyaları ayrıca listele. Orijinal dosyalara dokunma.</pre>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="guide__section" aria-labelledby="gorevler">
+      <span class="guide__eyebrow">Fikirler</span>
+      <h2 class="guide__h2" id="gorevler">Fatura ajanına söyleyebileceklerin</h2>
+      <ul class="guide-tasks">
+        <li class="guide-task"><span class="guide-task__prompt">“İndirilenler klasöründeki tüm e-Faturaları bul ve düzenle”</span><code class="guide-task__agent">invoice-organizer</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">“Bu yılın faturalarını aylara göre klasörle”</span><code class="guide-task__agent">invoice-organizer</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">“Telefonla çektiğim fişleri oku, toplam tutarı söyle”</span><code class="guide-task__agent">invoice-organizer</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">“Hangi firmaya bu yıl ne kadar ödedim, tabloya dök”</span><code class="guide-task__agent">invoice-organizer</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">“Muhasebecim için ay sonu listesini hazırla”</span><code class="guide-task__agent">invoice-organizer</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">“Tarihi ya da tutarı okunmayan faturaları göster”</span><code class="guide-task__agent">invoice-organizer</code></li>
+      </ul>
+    </section>
+
+    <section class="guide__section" aria-labelledby="sss">
+      <span class="guide__eyebrow">SSS</span>
+      <h2 class="guide__h2" id="sss">Sık sorulan sorular</h2>
+      <div class="guide-faq">
+        <details class="guide-faq__item"><summary class="guide-faq__q">Invoice Organizer ücretli mi?</summary><p class="guide-faq__a">Skill ücretsiz ve açık kaynak (ComposioHQ/awesome-claude-skills, Apache 2.0). Kullanmak için ücretli bir Claude aboneliği gerekiyor.</p></details>
+        <details class="guide-faq__item"><summary class="guide-faq__q">Orijinal faturalarım silinir mi?</summary><p class="guide-faq__a">Hayır. Skill orijinalleri korur, düzenlenmiş kopyalarla çalışır. Yine de ilk denemeden önce klasörün bir yedeğini al.</p></details>
+        <details class="guide-faq__item"><summary class="guide-faq__q">e-Fatura ve fiş fotoğraflarını okur mu?</summary><p class="guide-faq__a">Evet. PDF e-Fatura/e-Arşiv, fiş fotoğrafı (JPG, PNG) ve ekran görüntülerini okur. Bulanık ya da eksik olanları kontrol etmen için ayrıca listeler.</p></details>
+        <details class="guide-faq__item"><summary class="guide-faq__q">Faturalarım güvende mi?</summary><p class="guide-faq__a">Dosyalar bilgisayarında kalır; Claude yalnızca okuduğu içeriği işler. Paylaşmak istemediğin belgeleri o klasöre koyma.</p></details>
+        <details class="guide-faq__item"><summary class="guide-faq__q">Muhasebecinin yerini tutar mı?</summary><p class="guide-faq__a">Hayır. Evrak düzenleme ve liste çıkarma işini saatlerden dakikalara indirir; vergi ve KDV kararlarını muhasebecin verir.</p></details>
+        <details class="guide-faq__item"><summary class="guide-faq__q">Nasıl kaldırırım?</summary><p class="guide-faq__a"><code>~/.claude/skills/invoice-organizer</code> klasörünü silmen ya da Claude Code'a “invoice-organizer skill'ini kaldır” demen yeterli.</p></details>
+      </div>
+    </section>
+
+    <aside class="guide-cta" aria-labelledby="cta-title">
+      <h2 class="guide-cta__title" id="cta-title">Muhasebe işlerin tamamen otomatik olsun mu?</h2>
+      <p class="guide-cta__text">E-postana gelen faturaları kendisi toplayan, her ay düzenleyip muhasebecine gönderen bir yapay zekâ ajanını işletmene özel kuralım.</p>
+      <div class="guide-hero__actions">
+        <a class="guide-btn guide-btn--primary" href="https://wa.me/905356134528?text=Merhaba%20Faruk%2C%20fatura%20rehberinden%20ula%C5%9F%C4%B1yorum." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5Z"/></svg> WhatsApp'tan yaz</a>
+        <a class="guide-btn guide-btn--ghost" href="https://www.instagram.com/faarukkahya/" target="_blank" rel="noopener noreferrer">Instagram'da takip et</a>
+      </div>
+    </aside>
+
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <p>&copy; <span id="year">2026</span> Faruk Kahya. Tüm hakları saklıdır.</p>
+  </div>
+</footer>
+
+<script src="../../js/main.js" defer></script>
+</body>
+</html>
