@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Lead Research Assistant Kurulumu: Ücretsiz Müşteri Bulucu Ajan (Kod Bilmeden) — Faruk Kahya</title>
+<meta name="description" content="Claude'a ücretsiz Lead Research Assistant skill'ini kod bilmeden kur: işini anlat, sana uygun firmaları bulsun, 1-10 puanlasın, kime ulaşacağını söylesin ve ilk mesajı yazsın. Adım adım Türkçe rehber.">
+<link rel="canonical" href="https://farukkahya2882-cell.github.io/blog/musteri-bulucu-kurulumu/">
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="https://farukkahya2882-cell.github.io/blog/musteri-bulucu-kurulumu/">
+<meta property="og:title" content="Hâlâ müşteri mi bekliyorsun? Claude Müşteri Bulucu Ajan">
+<meta property="og:description" content="Ücretsiz Lead Research Assistant skill'ini kod bilmeden kur; sana uygun müşteri listesi ve ilk mesaj hazır olsun.">
+<meta property="og:image" content="https://farukkahya2882-cell.github.io/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Faruk Kahya — Claude Lead Research Assistant müşteri bulucu ajan kurulum rehberi">
+<meta property="og:site_name" content="Faruk Kahya">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Hâlâ müşteri mi bekliyorsun? Claude Müşteri Bulucu Ajan">
+<meta name="twitter:description" content="Ücretsiz Lead Research Assistant skill'ini kod bilmeden kur; sana uygun müşteri listesi ve ilk mesaj hazır olsun.">
+<meta name="twitter:image" content="https://farukkahya2882-cell.github.io/assets/og-image.jpg">
+
+<meta name="theme-color" content="#0a0a0a">
+<link rel="stylesheet" href="../../css/style.css">
+<link rel="stylesheet" href="../../css/guide.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://farukkahya2882-cell.github.io/blog/musteri-bulucu-kurulumu/#article",
+      "headline": "Claude Lead Research Assistant Kurulumu: Ücretsiz Müşteri Bulucu Ajan (Kod Bilmeden)",
+      "description": "Ücretsiz Lead Research Assistant skill'ini Claude'a kod bilmeden kurma rehberi.",
+      "inLanguage": "tr",
+      "datePublished": "2026-12-21",
+      "dateModified": "2026-12-21",
+      "mainEntityOfPage": "https://farukkahya2882-cell.github.io/blog/musteri-bulucu-kurulumu/",
+      "image": "https://farukkahya2882-cell.github.io/assets/og-image.jpg",
+      "author": { "@id": "https://farukkahya2882-cell.github.io/#faruk" },
+      "publisher": { "@id": "https://farukkahya2882-cell.github.io/#faruk" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://farukkahya2882-cell.github.io/#faruk",
+      "name": "Faruk Kahya",
+      "jobTitle": "SEO & GEO ve AI Agent Uzmanı",
+      "url": "https://farukkahya2882-cell.github.io/",
+      "sameAs": [
+        "https://www.linkedin.com/in/faruk-kahya-54ab56214/",
+        "https://www.instagram.com/faarukkahya/"
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "name": "Claude'a Lead Research Assistant skill'ini kurma",
+      "inLanguage": "tr",
+      "step": [
+        { "@type": "HowToStep", "position": 1, "name": "Claude Code'u aç", "text": "Ücretli bir Claude aboneliğiyle Claude Code'u aç." },
+        { "@type": "HowToStep", "position": 2, "name": "Skill'i kur", "text": "Sayfadaki hazır kurulum mesajını Claude Code'a yapıştır; lead-research-assistant skill'ini kişisel skill klasörüne kopyalar." },
+        { "@type": "HowToStep", "position": 3, "name": "İşini anlat", "text": "Ne sattığını, kime sattığını ve hangi şehirde çalıştığını yaz; Claude uygun firmaları bulur, puanlar ve ilk mesajı hazırlar." }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Lead Research Assistant ücretli mi?", "acceptedAnswer": { "@type": "Answer", "text": "Skill ücretsiz ve açık kaynaktır (ComposioHQ/awesome-claude-skills). Kullanmak için ücretli bir Claude aboneliği gerekir." } },
+        { "@type": "Question", "name": "Bulduğu firmalar gerçek mi?", "acceptedAnswer": { "@type": "Answer", "text": "Claude internette arama yaparak gerçek firmaları bulur ve web sitelerini verir. Yine de mesaj atmadan önce her firmanın sitesine kısaca göz at." } },
+        { "@type": "Question", "name": "Mesajları kendisi gönderir mi?", "acceptedAnswer": { "@type": "Answer", "text": "Hayır. Mesaj taslağını hazırlar; göndermek senin elinde. Bu sayede her mesajı kendi tarzına göre düzeltebilirsin." } },
+        { "@type": "Question", "name": "Küçük işletmeler için de çalışır mı?", "acceptedAnswer": { "@type": "Answer", "text": "Evet. Şehir, semt ve sektör vererek yerel müşteri arayabilirsin: kafe, klinik, emlak ofisi, ajans, toptancı fark etmez." } }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="guide-page">
+
+<a class="skip-link" href="#main">İçeriğe geç</a>
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="site-header__logo" href="../../">FK</a>
+    <button class="nav-toggle" type="button" id="nav-toggle"
+            aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç">
+      <span class="nav-toggle__bars" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Ana menü">
+      <ul class="site-nav__list">
+        <li><a href="../../#hizmetler">Hizmetler</a></li>
+        <li><a href="../../#hakkimda">Hakkımda</a></li>
+        <li><a href="../../#sss">SSS</a></li>
+        <li><a href="../../#iletisim">İletişim</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <article class="guide container">
+
+    <header class="guide-hero">
+      <span class="guide__eyebrow">Ücretsiz rehber · 5 dakikada kurulum</span>
+      <h1 class="guide-hero__title">Hâlâ müşteri mi bekliyorsun? <span class="guide-hero__accent">Claude müşteri bulucu ajan</span></h1>
+      <p class="guide-hero__lead">Reel'in altına HEDEF yazıp buraya geldiysen doğru yerdesin. Lead Research Assistant, Claude'a kurduğun ücretsiz bir skill: ne sattığını anlatıyorsun; sana uygun firmaları buluyor, her birini 1-10 arası puanlıyor, kime ve nereden ulaşman gerektiğini söylüyor ve ilk mesajı da senin yerine yazıyor.</p>
+      <div class="guide-hero__stats">
+        <div class="guide-stat"><span class="guide-stat__value">82K★</span><span class="guide-stat__label">koleksiyonun yıldızı</span></div>
+        <div class="guide-stat"><span class="guide-stat__value">5 dk</span><span class="guide-stat__label">kurulum süresi</span></div>
+        <div class="guide-stat"><span class="guide-stat__value">₺0</span><span class="guide-stat__label">açık kaynak skill</span></div>
+      </div>
+      <div class="guide-hero__actions">
+        <a class="guide-btn guide-btn--primary" href="#kurulum">Kuruluma geç <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+        <a class="guide-btn guide-btn--ghost" href="https://github.com/ComposioHQ/awesome-claude-skills/tree/master/lead-research-assistant" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg> GitHub'da gör</a>
+      </div>
+      <p class="guide-hero__meta">Faruk Kahya · <time datetime="2026-12-21">21 Aralık 2026</time></p>
+    </header>
+
+    <aside class="guide-quick" aria-labelledby="kisa-cevap">
+      <h2 class="guide-quick__title" id="kisa-cevap">Kısa cevap</h2>
+      <ol class="guide-quick__list">
+        <li class="guide-quick__item"><div><strong>Skill'i kur</strong><span>Claude Code'a hazır mesajı yapıştır, gerisini o yapar.</span></div></li>
+        <li class="guide-quick__item"><div><strong>İşini anlat</strong><span>Ne satıyorsun, kime satıyorsun, hangi şehirdesin?</span></div></li>
+        <li class="guide-quick__item"><div><strong>Listeyi al, mesajı gönder</strong><span>Puanlı firma listesi + her biri için hazır ilk mesaj.</span></div></li>
+      </ol>
+    </aside>
+
+    <section class="guide__section" aria-labelledby="neler">
+      <span class="guide__eyebrow">Neler yapıyor?</span>
+      <h2 class="guide__h2" id="neler">Senin için müşteri arayan asistan</h2>
+      <p class="guide__text"><strong>Lead Research Assistant</strong>, GitHub'da 82 bin yıldızlı <strong>ComposioHQ/awesome-claude-skills</strong> koleksiyonundaki müşteri bulma skill'i. Bir CRM'e ya da ücretli veri aracına bağlaman gerekmiyor; Claude'un internette arama özelliğini kullanıyor. Yaptığı dört iş:</p>
+      <div class="guide-agents">
+        <article class="agent-card">
+          <div class="agent-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div>
+          <h3 class="agent-card__name">Firma bulur</h3>
+          <code class="agent-card__id">sektör · şehir · büyüklük</code>
+          <p class="agent-card__desc">İdeal müşterini senden öğrenir; sektöre, şehre, büyüklüğe ve ihtiyaç işaretlerine (yeni şube, iş ilanı, haber) göre firma arar.</p>
+        </article>
+        <article class="agent-card">
+          <div class="agent-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg></div>
+          <h3 class="agent-card__name">Puanlar</h3>
+          <code class="agent-card__id">uygunluk 1-10</code>
+          <p class="agent-card__desc">Her firmaya neden uygun olduğunu açıklayan bir puan verir; önce en sıcak müşterilerle başlarsın.</p>
+        </article>
+        <article class="agent-card">
+          <div class="agent-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></div>
+          <h3 class="agent-card__name">Kime ulaşılır</h3>
+          <code class="agent-card__id">karar verici · kanal</code>
+          <p class="agent-card__desc">Firmada kiminle konuşman gerektiğini (sahibi, satın alma, pazarlama) ve hangi kanaldan yazacağını önerir.</p>
+        </article>
+        <article class="agent-card">
+          <div class="agent-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v12H5.2L4 17.2z"/><path d="M8 9h8M8 12h5"/></svg></div>
+          <h3 class="agent-card__name">İlk mesajı yazar</h3>
+          <code class="agent-card__id">kişiye özel taslak</code>
+          <p class="agent-card__desc">Her firma için konuşmayı başlatacak kısa, kişiye özel bir mesaj taslağı hazırlar; istersen listeyi CSV olarak da verir.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="guide__section" id="kurulum" aria-labelledby="kurulum-baslik">
+      <span class="guide__eyebrow">Kurulum</span>
+      <h2 class="guide__h2" id="kurulum-baslik">3 adımda müşteri bulucu ajanı kur</h2>
+      <div class="guide-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg><p>Gereken tek şey <strong>ücretli bir Claude aboneliği</strong> ve <strong>Claude Code</strong>. Bu skill bir eklenti mağazasında değil; GitHub'daki <code>lead-research-assistant</code> klasörünü bilgisayarındaki kişisel skill klasörüne (<code>~/.claude/skills/</code>) koymak yeterli. Aşağıdaki mesaj bunu senin yerine yaptırır.</p></div>
+
+      <ol class="guide-steps">
+        <li class="guide-step">
+          <h3 class="guide-step__title">Kurulum mesajını Claude Code'a gönder <span class="guide-tag">En kolayı</span></h3>
+          <p class="guide-step__text">Claude Code'u aç, bu mesajı olduğu gibi yapıştır. Claude her adımı anlatır ve izin ister.</p>
+          <div class="code-block">
+            <div class="code-block__bar">
+              <span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span>
+              <span class="code-block__label">kurulum-mesaji.txt</span>
+              <button class="code-block__copy" type="button" data-copy-target="install-prompt" aria-label="Kurulum mesajını kopyala">Kopyala</button>
+            </div>
+            <pre class="code-block__pre" id="install-prompt">Lead Research Assistant skill'ini kurmak istiyorum:
+https://github.com/ComposioHQ/awesome-claude-skills/tree/master/lead-research-assistant
+
+Lütfen:
+1. Bu klasördeki SKILL.md dosyasını indirip kişisel skill klasörüme (~/.claude/skills/lead-research-assistant/) koy. Sadece bu skill'i kur, deponun geri kalanını kurma.
+2. Hangi komutları çalıştıracağını bana söyle, onayımı almadan çalıştırma.
+3. Hiçbir şifre, API anahtarı veya token isteme ve ekrana yazma.
+4. Kurulum bitince skill'in yüklendiğini kontrol et ve küçük bir işletme sahibi olarak nasıl kullanacağımı Türkçe ve kısaca anlat.
+5. Bundan sonra benimle hep Türkçe konuş.</pre>
+          </div>
+        </li>
+        <li class="guide-step">
+          <h3 class="guide-step__title">Ya da komutlarla kendin kur</h3>
+          <p class="guide-step__text">Mac ya da Linux terminalinde sırayla çalıştır (Windows'ta 1. adımdaki mesajı kullanmak daha kolay):</p>
+          <div class="code-block">
+            <div class="code-block__bar">
+              <span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span>
+              <span class="code-block__label">terminal</span>
+              <button class="code-block__copy" type="button" data-copy-target="cmd-plugin" aria-label="Kurulum komutlarını kopyala">Kopyala</button>
+            </div>
+            <pre class="code-block__pre" id="cmd-plugin">mkdir -p ~/.claude/skills/lead-research-assistant
+curl -L -o ~/.claude/skills/lead-research-assistant/SKILL.md https://raw.githubusercontent.com/ComposioHQ/awesome-claude-skills/master/lead-research-assistant/SKILL.md</pre>
+          </div>
+        </li>
+        <li class="guide-step">
+          <h3 class="guide-step__title">Claude Code'u yeniden aç ve işini anlat</h3>
+          <p class="guide-step__text">Köşeli parantezli yerleri kendi işine göre doldur ve gönder:</p>
+          <div class="code-block">
+            <div class="code-block__bar">
+              <span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span>
+              <span class="code-block__label">ilk-mesaj.txt</span>
+              <button class="code-block__copy" type="button" data-copy-target="cmd-gorev" aria-label="İlk mesajı kopyala">Kopyala</button>
+            </div>
+            <pre class="code-block__pre" id="cmd-gorev">Bana Türkçe konuş. Lead Research Assistant skill'ini kullan.
+İşim: [ör. Kadıköy'de kafe ve restoranlara espresso makinesi satıyorum]
+İdeal müşterim: [ör. yeni açılan ya da şube açan kafeler, 2-20 çalışan]
+Şehir / bölge: [ör. İstanbul Anadolu yakası]
+
+1. Bana uygun 10 firma bul, web sitelerini ekle.
+2. Her birine 1-10 arası uygunluk puanı ver ve nedenini tek cümleyle yaz.
+3. Kime ve hangi kanaldan (Instagram, e-posta, telefon) ulaşmam gerektiğini söyle.
+4. Her firma için 2-3 cümlelik, samimi bir ilk mesaj taslağı yaz.
+5. Sonucu bir de CSV dosyası olarak kaydet.</pre>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="guide__section" aria-labelledby="gorevler">
+      <span class="guide__eyebrow">Fikirler</span>
+      <h2 class="guide__h2" id="gorevler">Müşteri bulucu ajana söyleyebileceklerin</h2>
+      <ul class="guide-tasks">
+        <li class="guide-task"><span class="guide-task__prompt">“İzmir'de son 6 ayda açılan diş kliniklerini bul”</span><code class="guide-task__agent">lead-research-assistant</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">“Web sitesi eski görünen 10 Ankara emlak ofisi bul, ilk mesajı yaz”</span><code class="guide-task__agent">lead-research-assistant</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">“İş ilanında ‘sosyal medya uzmanı’ arayan şirketleri listele”</span><code class="guide-task__agent">lead-research-assistant</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">“Rakibimin müşterilerine benzeyen firmaları bul”</span><code class="guide-task__agent">lead-research-assistant</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">“En yüksek puanlı 3 firmayı daha derin araştır”</span><code class="guide-task__agent">lead-research-assistant</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">“Listeyi Excel'e aktarılacak CSV olarak kaydet”</span><code class="guide-task__agent">lead-research-assistant</code></li>
+      </ul>
+    </section>
+
+    <section class="guide__section" aria-labelledby="sss">
+      <span class="guide__eyebrow">SSS</span>
+      <h2 class="guide__h2" id="sss">Sık sorulan sorular</h2>
+      <div class="guide-faq">
+        <details class="guide-faq__item"><summary class="guide-faq__q">Lead Research Assistant ücretli mi?</summary><p class="guide-faq__a">Skill ücretsiz ve açık kaynak (ComposioHQ/awesome-claude-skills). Kullanmak için ücretli bir Claude aboneliği gerekiyor.</p></details>
+        <details class="guide-faq__item"><summary class="guide-faq__q">Bulduğu firmalar gerçek mi?</summary><p class="guide-faq__a">Claude internette arama yaparak gerçek firmaları bulur ve web sitelerini verir. Yine de mesaj atmadan önce her firmanın sitesine kısaca göz at; kapanmış ya da taşınmış işletmeler olabilir.</p></details>
+        <details class="guide-faq__item"><summary class="guide-faq__q">Mesajları kendisi gönderir mi?</summary><p class="guide-faq__a">Hayır. Mesaj taslağını hazırlar, göndermek senin elinde. Böylece her mesajı kendi tarzına göre düzeltebilirsin.</p></details>
+        <details class="guide-faq__item"><summary class="guide-faq__q">Küçük işletmeler için de çalışır mı?</summary><p class="guide-faq__a">Evet. Şehir, semt ve sektör vererek yerel müşteri arayabilirsin: kafe, klinik, emlak ofisi, ajans, toptancı fark etmez.</p></details>
+        <details class="guide-faq__item"><summary class="guide-faq__q">Kişisel veri toplar mı?</summary><p class="guide-faq__a">Herkese açık firma bilgilerini (web sitesi, sektör, haberler) kullanır. Kişilere toplu ve izinsiz mesaj atma; KVKK'ya uygun, kişiye özel ve az sayıda mesajla ilerle.</p></details>
+        <details class="guide-faq__item"><summary class="guide-faq__q">Nasıl kaldırırım?</summary><p class="guide-faq__a"><code>~/.claude/skills/lead-research-assistant</code> klasörünü silmen ya da Claude Code'a “lead-research-assistant skill'ini kaldır” demen yeterli.</p></details>
+      </div>
+    </section>
+
+    <aside class="guide-cta" aria-labelledby="cta-title">
+      <h2 class="guide-cta__title" id="cta-title">Müşteri bulma işin tamamen otomatik olsun mu?</h2>
+      <p class="guide-cta__text">Her hafta yeni müşteri adaylarını kendisi bulan, puanlayan ve sana hazır mesajlarla getiren bir yapay zekâ ajanını işletmene özel kuralım.</p>
+      <div class="guide-hero__actions">
+        <a class="guide-btn guide-btn--primary" href="https://wa.me/905356134528?text=Merhaba%20Faruk%2C%20m%C3%BC%C5%9Fteri%20bulucu%20rehberinden%20ula%C5%9F%C4%B1yorum." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5Z"/></svg> WhatsApp'tan yaz</a>
+        <a class="guide-btn guide-btn--ghost" href="https://www.instagram.com/faarukkahya/" target="_blank" rel="noopener noreferrer">Instagram'da takip et</a>
+      </div>
+    </aside>
+
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <p>&copy; <span id="year">2026</span> Faruk Kahya. Tüm hakları saklıdır.</p>
+  </div>
+</footer>
+
+<script src="../../js/main.js" defer></script>
+</body>
+</html>
