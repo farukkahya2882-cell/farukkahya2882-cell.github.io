@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Business Analytics Kurulumu: Claude ile Ücretsiz Yapay Zekâ İş Analisti (Kod Bilmeden) — Faruk Kahya</title>
+<meta name="description" content="Claude'a ücretsiz Business Analytics eklentisini kod bilmeden kur: satış tablonu okusun, hangi ürünün zarar ettirdiğini, hangi giderin şiştiğini ve ne yapman gerektiğini söylesin. Türkçe rehber.">
+<link rel="canonical" href="https://farukkahya2882-cell.github.io/blog/isletme-analisti-kurulumu/">
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="https://farukkahya2882-cell.github.io/blog/isletme-analisti-kurulumu/">
+<meta property="og:title" content="Paran nereden kaçıyor? Claude iş analisti ajanı">
+<meta property="og:description" content="Satış tablonu okuyup zararı, şişen gideri ve en kârlı ürünü gösteren ücretsiz Business Analytics eklentisini Claude'a kod bilmeden kur.">
+<meta property="og:image" content="https://farukkahya2882-cell.github.io/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Faruk Kahya — Business Analytics iş analisti kurulum rehberi">
+<meta property="og:site_name" content="Faruk Kahya">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Paran nereden kaçıyor? Claude iş analisti ajanı">
+<meta name="twitter:description" content="Satış tablonu okuyup zararı, şişen gideri ve en kârlı ürünü gösteren ücretsiz Business Analytics eklentisini Claude'a kod bilmeden kur.">
+<meta name="twitter:image" content="https://farukkahya2882-cell.github.io/assets/og-image.jpg">
+
+<meta name="theme-color" content="#0a0a0a">
+<link rel="stylesheet" href="../../css/style.css">
+<link rel="stylesheet" href="../../css/guide.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://farukkahya2882-cell.github.io/blog/isletme-analisti-kurulumu/#article",
+      "headline": "Business Analytics Kurulumu: Claude ile Ücretsiz Yapay Zekâ İş Analisti (Kod Bilmeden)",
+      "description": "Claude'a ücretsiz Business Analytics eklentisini kod bilmeden kur: satış tablonu okusun, hangi ürünün zarar ettirdiğini, hangi giderin şiştiğini ve ne yapman gerektiğini söylesin. Türkçe rehber.",
+      "inLanguage": "tr",
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23",
+      "mainEntityOfPage": "https://farukkahya2882-cell.github.io/blog/isletme-analisti-kurulumu/",
+      "image": "https://farukkahya2882-cell.github.io/assets/og-image.jpg",
+      "author": {
+        "@id": "https://farukkahya2882-cell.github.io/#faruk"
+      },
+      "publisher": {
+        "@id": "https://farukkahya2882-cell.github.io/#faruk"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://farukkahya2882-cell.github.io/#faruk",
+      "name": "Faruk Kahya",
+      "jobTitle": "SEO & GEO ve AI Agent Uzmanı",
+      "url": "https://farukkahya2882-cell.github.io/",
+      "sameAs": [
+        "https://www.linkedin.com/in/faruk-kahya-54ab56214/",
+        "https://www.instagram.com/faarukkahya/"
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "name": "Claude'a Business Analytics eklentisini kurma",
+      "inLanguage": "tr",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Claude Code'u aç",
+          "text": "Ücretli bir Claude aboneliğiyle Claude Code'u aç."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Eklentiyi kur",
+          "text": "Sayfadaki hazır kurulum mesajını Claude Code'a yapıştır ya da iki komutu kendin yaz."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Satış tablonu analiz ettir",
+          "text": "Satış ve gider dosyanı klasöre koy, hazır ilk mesajı gönder; zarar eden ürünleri, şişen giderleri ve önerileri içeren rapor gelsin."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Business Analytics ücretli mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Eklenti ücretsiz ve MIT lisanslı açık kaynak. Kullanmak için Claude Code'u açan ücretli bir Claude aboneliği gerekiyor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hangi dosyaları okuyabilir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Excel (.xlsx), CSV ve düz metin tablolarıyla çalışır. Kasa programından, e-ticaret panelinden ya da muhasebe yazılımından aldığın satış ve gider dökümünü dışa aktarıp klasöre koyman yeterli."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Türkçe çalışıyor mu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Eklentinin talimatları İngilizce ama Claude'a Türkçe yazarsan Türkçe cevap verir, raporu da Türkçe hazırlar. Sütun adların Türkçe olabilir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Muhasebecinin yerini tutar mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. Rakamlarını okuyup nerede para kaçtığını ve ne yapabileceğini gösterir; vergi, beyanname ve resmi kayıt işleri için mali müşavirin gerekli. Rapor bir görüş, garanti değil; önemli kararlardan önce rakamları kendin de kontrol et."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Satış verilerim nereye gidiyor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dosyalar kendi bilgisayarında kalır; Claude analiz için içeriklerini okur ve bunlar Claude'a yazdığın her mesaj gibi işlenmek üzere Anthropic'e gider. Müşteri adı, telefon ve kart bilgisi gibi kişisel verileri dosyadan çıkararak paylaş."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Nasıl kaldırırım?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Claude Code'da '/plugin uninstall business-analytics@claude-code-workflows' yaz ya da Claude'a “Business Analytics eklentisini kaldır” de."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="guide-page">
+
+<a class="skip-link" href="#main">İçeriğe geç</a>
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="site-header__logo" href="../../">FK</a>
+    <button class="nav-toggle" type="button" id="nav-toggle"
+            aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç">
+      <span class="nav-toggle__bars" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Ana menü">
+      <ul class="site-nav__list">
+        <li><a href="../../#hizmetler">Hizmetler</a></li>
+        <li><a href="../../#hakkimda">Hakkımda</a></li>
+        <li><a href="../../#sss">SSS</a></li>
+        <li><a href="../../#iletisim">İletişim</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <article class="guide container">
+
+    <header class="guide-hero">
+      <span class="guide__eyebrow">Ücretsiz rehber · 5 dakikada kurulum</span>
+      <h1 class="guide-hero__title">Paran nereden kaçıyor? <span class="guide-hero__accent">Claude iş analisti ajanı</span></h1>
+      <p class="guide-hero__lead">Reel'in altına KASA yazıp buraya geldiysen doğru yerdesin. Business Analytics, Claude'a bir iş analisti ajanı ekleyen ücretsiz bir eklenti. Satış tablonu veriyorsun; hangi ürünün zarar ettirdiğini, hangi giderin şiştiğini ve en çok neden kazandığını gösteriyor. Sonunda ne yapman gerektiğini sade bir raporla söylüyor.</p>
+      <div class="guide-hero__stats">
+        <div class="guide-stat"><span class="guide-stat__value">1+2</span><span class="guide-stat__label">analist ajan + 2 skill</span></div>
+        <div class="guide-stat"><span class="guide-stat__value">44K★</span><span class="guide-stat__label">koleksiyonun GitHub yıldızı</span></div>
+        <div class="guide-stat"><span class="guide-stat__value">₺0</span><span class="guide-stat__label">MIT lisans</span></div>
+      </div>
+      <div class="guide-hero__actions">
+        <a class="guide-btn guide-btn--primary" href="#kurulum">Kuruluma geç <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+        <a class="guide-btn guide-btn--ghost" href="https://github.com/wshobson/agents/tree/main/plugins/business-analytics" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg> GitHub'da gör</a>
+      </div>
+      <p class="guide-hero__meta">Faruk Kahya · <time datetime="2026-12-23">23 Aralık 2026</time></p>
+    </header>
+
+    <aside class="guide-quick" aria-labelledby="kisa-cevap">
+      <h2 class="guide-quick__title" id="kisa-cevap">Kısa cevap</h2>
+      <ol class="guide-quick__list">
+        <li class="guide-quick__item"><div><strong>Eklentiyi kur</strong><span>Claude Code'a hazır mesajı yapıştır.</span></div></li>
+        <li class="guide-quick__item"><div><strong>Tablonu ver</strong><span>Satış ve gider dökümünü Excel ya da CSV olarak klasöre koy.</span></div></li>
+        <li class="guide-quick__item"><div><strong>Raporu oku</strong><span>Zarar, şişen gider, en kârlı ürün ve öneriler. Son söz sende.</span></div></li>
+      </ol>
+    </aside>
+
+    <section class="guide__section" aria-labelledby="neler">
+      <span class="guide__eyebrow">Neler yapıyor?</span>
+      <h2 class="guide__h2" id="neler">Cebindeki iş analisti</h2>
+      <p class="guide__text"><strong>Business Analytics</strong>, açık kaynak <strong>wshobson/agents</strong> koleksiyonundaki bir eklenti. İçinde bir <strong>business-analyst</strong> ajanı ve iki skill var: <strong>kpi-dashboard-design</strong> (takip edilecek rakamları seçer) ve <strong>data-storytelling</strong> (rakamları anlaşılır rapora çevirir). Kasada biriken veriye kimse bakmıyorsa, bakacak birini işe almış olursun:</p>
+      <div class="guide-agents">
+        <article class="agent-card">
+          <div class="agent-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 4v16"/></svg></div>
+          <h3 class="agent-card__name">Tabloyu okur</h3>
+          <code class="agent-card__id">business-analyst</code>
+          <p class="agent-card__desc">Excel veya CSV satış ve gider dökümünü anlar; ürün, ay ve kategoriye göre ayırır.</p>
+        </article>
+        <article class="agent-card">
+          <div class="agent-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18l5-6 4 3 7-9"/><path d="M15 6h5v5"/></svg></div>
+          <h3 class="agent-card__name">Kârı hesaplar</h3>
+          <code class="agent-card__id">business-analyst</code>
+          <p class="agent-card__desc">Hangi ürün kazandırıyor, hangisi zarar ettiriyor; marjı tek tek çıkarır.</p>
+        </article>
+        <article class="agent-card">
+          <div class="agent-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+          <h3 class="agent-card__name">Kaçağı bulur</h3>
+          <code class="agent-card__id">kpi-dashboard-design</code>
+          <p class="agent-card__desc">Şişen giderleri ve her hafta takip etmen gereken birkaç temel rakamı belirler.</p>
+        </article>
+        <article class="agent-card">
+          <div class="agent-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H8l-4 4z"/><path d="M8 10h8"/></svg></div>
+          <h3 class="agent-card__name">Sade rapor yazar</h3>
+          <code class="agent-card__id">data-storytelling</code>
+          <p class="agent-card__desc">Rakamları “ne oldu, neden, ne yapmalı” diye anlatan kısa bir rapora çevirir.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="guide__section" id="kurulum" aria-labelledby="kurulum-baslik">
+      <span class="guide__eyebrow">Kurulum</span>
+      <h2 class="guide__h2" id="kurulum-baslik">3 adımda iş analistini kur</h2>
+      <div class="guide-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg><p>Gereken tek şey <strong>Claude Code</strong> ve onu açan <strong>ücretli bir Claude aboneliği</strong>. Kod bilmen gerekmiyor; aşağıdaki mesajı yapıştırman yeterli.</p></div>
+
+      <ol class="guide-steps">
+        <li class="guide-step">
+          <h3 class="guide-step__title">Kurulum mesajını Claude Code'a gönder <span class="guide-tag">En kolayı</span></h3>
+          <p class="guide-step__text">Claude Code'u aç, bu mesajı olduğu gibi yapıştır. Claude her adımı anlatır ve izin ister.</p>
+          <div class="code-block">
+            <div class="code-block__bar">
+              <span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span>
+              <span class="code-block__label">kurulum-mesaji.txt</span>
+              <button class="code-block__copy" type="button" data-copy-target="install-prompt" aria-label="Kurulum mesajını kopyala">Kopyala</button>
+            </div>
+            <pre class="code-block__pre" id="install-prompt">Business Analytics eklentisini kurmak istiyorum:
+https://github.com/wshobson/agents/tree/main/plugins/business-analytics
+
+Lütfen:
+1. Sadece business-analytics eklentisini kur (claude-code-workflows pazar yerinden).
+2. Hangi komutları çalıştıracağını bana söyle, onayımı almadan kurma.
+3. Hiçbir şifre, API anahtarı veya token isteme ve ekrana yazma.
+4. Kurulum bitince neler yapabildiğini Türkçe, 3 maddeyle anlat.
+5. Bundan sonra benimle hep Türkçe konuş.</pre>
+          </div>
+        </li>
+        <li class="guide-step">
+          <h3 class="guide-step__title">Ya da komutlarla kendin kur</h3>
+          <p class="guide-step__text">Claude Code'un içinde sırayla şunları yaz:</p>
+          <div class="code-block">
+            <div class="code-block__bar">
+              <span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span>
+              <span class="code-block__label">claude-code</span>
+              <button class="code-block__copy" type="button" data-copy-target="cmd-plugin" aria-label="Eklenti komutlarını kopyala">Kopyala</button>
+            </div>
+            <pre class="code-block__pre" id="cmd-plugin">/plugin marketplace add wshobson/agents
+/plugin install business-analytics@claude-code-workflows</pre>
+          </div>
+        </li>
+        <li class="guide-step">
+          <h3 class="guide-step__title">Claude Code'u yeniden aç ve tablonu analiz ettir</h3>
+          <p class="guide-step__text">Satış dosyanı Claude Code'u açtığın klasöre koy. Köşeli parantezleri kendi bilgilerinle doldur; müşteri adı ve telefon gibi kişisel bilgileri dosyadan önce sil.</p>
+          <div class="code-block">
+            <div class="code-block__bar">
+              <span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span>
+              <span class="code-block__label">ilk-mesaj.txt</span>
+              <button class="code-block__copy" type="button" data-copy-target="cmd-gorev" aria-label="İlk mesajı kopyala">Kopyala</button>
+            </div>
+            <pre class="code-block__pre" id="cmd-gorev">Benimle Türkçe konuş. business-analyst ajanını kullan.
+Bu klasördeki [satislar.xlsx] dosyası son [3] ayın satış ve gider dökümüm.
+İşletmem: [ne satıyorsun, hangi şehir, kaç çalışan].
+1. Hangi ürün veya hizmet zarar ettiriyor, hangisi en çok kazandırıyor?
+2. Hangi gider kalemi son aylarda şişti?
+3. Önümüzdeki ay yapmam gereken en önemli 3 şey ne?
+Bilmediğin rakamı uydurma, bana sor. Sonunda tek sayfalık sade bir rapor yaz; kararı ben vereceğim.</pre>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="guide__section" aria-labelledby="gorevler">
+      <span class="guide__eyebrow">Fikirler</span>
+      <h2 class="guide__h2" id="gorevler">İş analistine sorabileceklerin</h2>
+      <ul class="guide-tasks">
+        <li class="guide-task"><span class="guide-task__prompt">“Hangi günler ve saatler en çok satıyorum? Personel planımı buna göre öner”</span><code class="guide-task__agent">business-analyst</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">“Bu ayın raporunu geçen ayla karşılaştır, ne değişti?”</span><code class="guide-task__agent">data-storytelling</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">“Her hafta bakmam gereken 5 rakamı seç, basit bir takip tablosu yap”</span><code class="guide-task__agent">kpi-dashboard-design</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">“Bu ürüne yüzde 10 zam yaparsam kârım nasıl değişir? Hesapla”</span><code class="guide-task__agent">business-analyst</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">“Gider tabloma bak, kısabileceğim 3 kalemi göster”</span><code class="guide-task__agent">business-analyst</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">“Raporu ortağıma göndereceğim, kısa ve anlaşılır hale getir”</span><code class="guide-task__agent">data-storytelling</code></li>
+      </ul>
+    </section>
+
+    <section class="guide__section" aria-labelledby="sss">
+      <span class="guide__eyebrow">SSS</span>
+      <h2 class="guide__h2" id="sss">Sık sorulan sorular</h2>
+      <div class="guide-faq">
+        <details class="guide-faq__item"><summary class="guide-faq__q">Business Analytics ücretli mi?</summary><p class="guide-faq__a">Eklenti ücretsiz ve MIT lisanslı açık kaynak. Kullanmak için Claude Code'u açan ücretli bir Claude aboneliği gerekiyor.</p></details>
+        <details class="guide-faq__item"><summary class="guide-faq__q">Hangi dosyaları okuyabilir?</summary><p class="guide-faq__a">Excel (.xlsx), CSV ve düz metin tablolarıyla çalışır. Kasa programından, e-ticaret panelinden ya da muhasebe yazılımından aldığın satış ve gider dökümünü dışa aktarıp klasöre koyman yeterli.</p></details>
+        <details class="guide-faq__item"><summary class="guide-faq__q">Türkçe çalışıyor mu?</summary><p class="guide-faq__a">Eklentinin talimatları İngilizce ama Claude'a Türkçe yazarsan Türkçe cevap verir, raporu da Türkçe hazırlar. Sütun adların Türkçe olabilir.</p></details>
+        <details class="guide-faq__item"><summary class="guide-faq__q">Muhasebecinin yerini tutar mı?</summary><p class="guide-faq__a">Hayır. Rakamlarını okuyup nerede para kaçtığını ve ne yapabileceğini gösterir; vergi, beyanname ve resmi kayıt işleri için mali müşavirin gerekli. Rapor bir görüş, garanti değil; önemli kararlardan önce rakamları kendin de kontrol et.</p></details>
+        <details class="guide-faq__item"><summary class="guide-faq__q">Satış verilerim nereye gidiyor?</summary><p class="guide-faq__a">Dosyalar kendi bilgisayarında kalır; Claude analiz için içeriklerini okur ve bunlar Claude'a yazdığın her mesaj gibi işlenmek üzere Anthropic'e gider. Müşteri adı, telefon ve kart bilgisi gibi kişisel verileri dosyadan çıkararak paylaş.</p></details>
+        <details class="guide-faq__item"><summary class="guide-faq__q">Nasıl kaldırırım?</summary><p class="guide-faq__a">Claude Code'da <code>/plugin uninstall business-analytics@claude-code-workflows</code> yaz ya da Claude'a “Business Analytics eklentisini kaldır” de.</p></details>
+      </div>
+    </section>
+
+    <aside class="guide-cta" aria-labelledby="cta-title">
+      <h2 class="guide-cta__title" id="cta-title">İşletmene özel bir yapay zekâ ekibi mi istiyorsun?</h2>
+      <p class="guide-cta__text">Kendi rakamlarınla çalışan, raporlarını her ay hazırlayan ve sürecine göre ayarlanmış yapay zekâ ajanlarını birlikte kuralım.</p>
+      <div class="guide-hero__actions">
+        <a class="guide-btn guide-btn--primary" href="https://wa.me/905356134528?text=Merhaba%20Faruk%2C%20i%C5%9F%20analisti%20rehberinden%20ula%C5%9F%C4%B1yorum." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5Z"/></svg> WhatsApp'tan yaz</a>
+        <a class="guide-btn guide-btn--ghost" href="https://www.instagram.com/faarukkahya/" target="_blank" rel="noopener noreferrer">Instagram'da takip et</a>
+      </div>
+    </aside>
+
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <p>&copy; <span id="year">2026</span> Faruk Kahya. Tüm hakları saklıdır.</p>
+  </div>
+</footer>
+
+<script src="../../js/main.js" defer></script>
+</body>
+</html>
