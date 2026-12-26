@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frontend Slides Kurulumu: Claude ile Dakikalar İçinde Teklif Sunumu Hazırla (Kod Bilmeden) — Faruk Kahya</title>
+<meta name="description" content="Müşterine teklif sunumu için sabaha kadar mı uğraşıyorsun? Ücretsiz Frontend Slides skill'ini Claude'a kod bilmeden kur: 3 tasarım göstersin, seçtiğinle tüm sunumu hazırlasın, eski PowerPoint'ini yenilesin. Türkçe rehber.">
+<link rel="canonical" href="https://farukkahya2882-cell.github.io/blog/sunum-ajani-kurulumu/">
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="https://farukkahya2882-cell.github.io/blog/sunum-ajani-kurulumu/">
+<meta property="og:title" content="Teklif sunumu için sabahlama: Claude sunum ajanı (Frontend Slides)">
+<meta property="og:description" content="35 bin yıldızlı ücretsiz Frontend Slides skill'ini Claude'a kod bilmeden kur: konunu yaz, 3 tasarımdan birini seç, sunumun dakikalar içinde hazır olsun.">
+<meta property="og:image" content="https://farukkahya2882-cell.github.io/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Faruk Kahya — Claude sunum ajanı kurulum rehberi">
+<meta property="og:site_name" content="Faruk Kahya">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Teklif sunumu için sabahlama: Claude sunum ajanı (Frontend Slides)">
+<meta name="twitter:description" content="35 bin yıldızlı ücretsiz Frontend Slides skill'ini Claude'a kod bilmeden kur: konunu yaz, 3 tasarımdan birini seç, sunumun dakikalar içinde hazır olsun.">
+<meta name="twitter:image" content="https://farukkahya2882-cell.github.io/assets/og-image.jpg">
+
+<meta name="theme-color" content="#0a0a0a">
+<link rel="stylesheet" href="../../css/style.css">
+<link rel="stylesheet" href="../../css/guide.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://farukkahya2882-cell.github.io/blog/sunum-ajani-kurulumu/#article",
+      "headline": "Frontend Slides Kurulumu: Claude ile Dakikalar İçinde Teklif Sunumu Hazırla (Kod Bilmeden)",
+      "description": "Müşterine teklif sunumu için sabaha kadar mı uğraşıyorsun? Ücretsiz Frontend Slides skill'ini Claude'a kod bilmeden kur: 3 tasarım göstersin, seçtiğinle tüm sunumu hazırlasın, eski PowerPoint'ini yenilesin. Türkçe rehber.",
+      "inLanguage": "tr",
+      "datePublished": "2026-12-27",
+      "dateModified": "2026-12-27",
+      "mainEntityOfPage": "https://farukkahya2882-cell.github.io/blog/sunum-ajani-kurulumu/",
+      "image": "https://farukkahya2882-cell.github.io/assets/og-image.jpg",
+      "author": {
+        "@id": "https://farukkahya2882-cell.github.io/#faruk"
+      },
+      "publisher": {
+        "@id": "https://farukkahya2882-cell.github.io/#faruk"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://farukkahya2882-cell.github.io/#faruk",
+      "name": "Faruk Kahya",
+      "jobTitle": "SEO & GEO ve AI Agent Uzmanı",
+      "url": "https://farukkahya2882-cell.github.io/",
+      "sameAs": [
+        "https://www.linkedin.com/in/faruk-kahya-54ab56214/",
+        "https://www.instagram.com/faarukkahya/"
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "name": "Claude'a Frontend Slides skill'ini kurma",
+      "inLanguage": "tr",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Claude Code'u aç",
+          "text": "Ücretli bir Claude aboneliğiyle Claude Code'u aç."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Skill'i kur",
+          "text": "Sayfadaki hazır kurulum mesajını Claude Code'a yapıştır ya da iki komutu ayrı ayrı yaz."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Konunu yaz, tasarımı seç",
+          "text": "Sunumun konusunu ve içeriğini yaz; Claude'un gösterdiği 3 tasarım önizlemesinden birini seç, sunum hazırlansın."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Frontend Slides ücretli mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Skill ücretsiz ve MIT lisanslı açık kaynak. Claude Code ile kullanmak için ücretli bir Claude aboneliği gerekiyor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Sunum PowerPoint dosyası olarak mı çıkıyor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır, tarayıcıda açılan tek bir HTML dosyası olarak çıkıyor; telefonda da, bilgisayarda da açılır. İstersen Claude'dan PDF'e çevirmesini ya da paylaşılabilir bir link oluşturmasını isteyebilirsin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Türkçe sunum hazırlar mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Skill'in talimatları İngilizce ama içeriği senin yazdığın dilde hazırlar. İlk mesajında “sunum Türkçe olsun” demen yeterli; Türkçe karakterlerin doğru göründüğünü bir kez kontrol et."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Eski PowerPoint dosyamı nasıl yenilerim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": ".pptx dosyanı proje klasörüne koy ve Claude'a “Bu PowerPoint'i modern bir web sunumuna çevir” de. Metinleri, görselleri ve notları çıkarır, sana gösterir, onaylarsan yeni tasarımla yeniden kurar. Bunun için bilgisayarında Python olması gerekir; eksikse Claude kurulumunu anlatır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Nasıl kaldırırım?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Claude Code'da /plugin uninstall frontend-slides@frontend-slides yaz ya da Claude'a “Frontend Slides eklentisini kaldır” de."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="guide-page">
+
+<a class="skip-link" href="#main">İçeriğe geç</a>
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="site-header__logo" href="../../">FK</a>
+    <button class="nav-toggle" type="button" id="nav-toggle"
+            aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç">
+      <span class="nav-toggle__bars" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Ana menü">
+      <ul class="site-nav__list">
+        <li><a href="../../#hizmetler">Hizmetler</a></li>
+        <li><a href="../../#hakkimda">Hakkımda</a></li>
+        <li><a href="../../#sss">SSS</a></li>
+        <li><a href="../../#iletisim">İletişim</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <article class="guide container">
+
+    <header class="guide-hero">
+      <span class="guide__eyebrow">Ücretsiz rehber · 5 dakikada kurulum</span>
+      <h1 class="guide-hero__title">Teklif sunumu için sabahlamaya son <span class="guide-hero__accent">Claude sunum ajanı: Frontend Slides</span></h1>
+      <p class="guide-hero__lead">Reel'in altına SUNUM yazıp buraya geldiysen doğru yerdesin. Frontend Slides, Claude'a eklenen ücretsiz bir skill. Sunumun konusunu yazıyorsun, sana üç farklı tasarım önizlemesi gösteriyor; birini seçince bütün sunumu dakikalar içinde hazırlıyor. Eski PowerPoint dosyanı verirsen onu da modern bir sunuma çeviriyor.</p>
+      <div class="guide-hero__stats">
+        <div class="guide-stat"><span class="guide-stat__value">3</span><span class="guide-stat__label">tasarım önizlemesi</span></div>
+        <div class="guide-stat"><span class="guide-stat__value">35K★</span><span class="guide-stat__label">GitHub yıldızı</span></div>
+        <div class="guide-stat"><span class="guide-stat__value">₺0</span><span class="guide-stat__label">MIT lisans</span></div>
+      </div>
+      <div class="guide-hero__actions">
+        <a class="guide-btn guide-btn--primary" href="#kurulum">Kuruluma geç <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+        <a class="guide-btn guide-btn--ghost" href="https://github.com/zarazhangrui/frontend-slides" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg> GitHub'da gör</a>
+      </div>
+      <p class="guide-hero__meta">Faruk Kahya · <time datetime="2026-12-27">27 Aralık 2026</time></p>
+    </header>
+
+    <aside class="guide-quick" aria-labelledby="kisa-cevap">
+      <h2 class="guide-quick__title" id="kisa-cevap">Kısa cevap</h2>
+      <ol class="guide-quick__list">
+        <li class="guide-quick__item"><div><strong>Skill'i kur</strong><span>Claude Code'a hazır mesajı yapıştır.</span></div></li>
+        <li class="guide-quick__item"><div><strong>Konunu yaz</strong><span>Kime, ne anlatacağını birkaç cümleyle söyle.</span></div></li>
+        <li class="guide-quick__item"><div><strong>Tasarımı seç</strong><span>3 önizlemeden birini seç, sunum hazır.</span></div></li>
+      </ol>
+    </aside>
+
+    <section class="guide__section" aria-labelledby="neler">
+      <span class="guide__eyebrow">Neler yapıyor?</span>
+      <h2 class="guide__h2" id="neler">Tasarımcı gibi düşünen sunum ajanı</h2>
+      <p class="guide__text"><strong>Frontend Slides</strong>, tasarım bilmeyenler için yazılmış açık kaynak bir skill. “Nasıl bir tasarım istiyorsun?” diye sormak yerine önce örnek gösteriyor, sen beğendiğini seçiyorsun. Müşteri teklifi, yatırımcı sunumu, ekip toplantısı ya da eğitim için kullanabilirsin.</p>
+      <div class="guide-agents">
+        <article class="agent-card">
+          <div class="agent-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg></div>
+          <h3 class="agent-card__name">3 tasarım önizlemesi</h3>
+          <code class="agent-card__id">göster, seç</code>
+          <p class="agent-card__desc">Konuna göre üç farklı tarzda açılış slaytı çiziyor: biri sade ve güvenli, biri cesur, biri sürpriz. Beğendiğini seçmen yeterli.</p>
+        </article>
+        <article class="agent-card">
+          <div class="agent-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></div>
+          <h3 class="agent-card__name">Hazır sunum</h3>
+          <code class="agent-card__id">tek HTML dosya</code>
+          <p class="agent-card__desc">Seçtiğin tasarımla bütün slaytları, geçiş animasyonlarıyla birlikte hazırlayıp tarayıcıda açıyor. Ek program gerekmiyor.</p>
+        </article>
+        <article class="agent-card">
+          <div class="agent-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg></div>
+          <h3 class="agent-card__name">Eski PowerPoint'i yeniler</h3>
+          <code class="agent-card__id">.pptx → yeni sunum</code>
+          <p class="agent-card__desc">Eski sunumundaki metinleri, görselleri ve notları çıkarıp sana gösteriyor, onaylarsan yeni tasarımla baştan kuruyor.</p>
+        </article>
+        <article class="agent-card">
+          <div class="agent-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></div>
+          <h3 class="agent-card__name">PDF veya link</h3>
+          <code class="agent-card__id">paylaş</code>
+          <p class="agent-card__desc">Bitince sunumu e-postayla göndermek için PDF'e çevirebilir ya da müşterine atacağın bir link oluşturabilir (ücretsiz Vercel hesabıyla).</p>
+        </article>
+      </div>
+      <p class="guide__text">Sunumlar 16:9 sabit sahnede hazırlanır; telefonda açılsa da düzeni bozulmaz. “Yapay zekâ yapmış” gibi duran mor gradyanlı hazır görünümlerden bilerek kaçınır.</p>
+    </section>
+
+    <section class="guide__section" id="kurulum" aria-labelledby="kurulum-baslik">
+      <span class="guide__eyebrow">Kurulum</span>
+      <h2 class="guide__h2" id="kurulum-baslik">3 adımda Frontend Slides'ı kur</h2>
+      <div class="guide-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg><p>Gereken tek şey <strong>Claude Code</strong> ve onu açan <strong>ücretli bir Claude aboneliği</strong>. Kod bilmen gerekmiyor, şifre veya API anahtarı istenmiyor. Sunumu kaydetmek için masaüstünde boş bir klasör açıp Claude Code'u o klasörde başlatman yeterli.</p></div>
+
+      <ol class="guide-steps">
+        <li class="guide-step">
+          <h3 class="guide-step__title">Kurulum mesajını Claude Code'a gönder <span class="guide-tag">En kolayı</span></h3>
+          <p class="guide-step__text">Claude Code'u aç ve bu mesajı olduğu gibi yapıştır.</p>
+          <div class="code-block">
+            <div class="code-block__bar">
+              <span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span>
+              <span class="code-block__label">kurulum-mesaji.txt</span>
+              <button class="code-block__copy" type="button" data-copy-target="install-prompt" aria-label="Kurulum mesajını kopyala">Kopyala</button>
+            </div>
+            <pre class="code-block__pre" id="install-prompt">Frontend Slides skill'ini kurmak istiyorum:
+https://github.com/zarazhangrui/frontend-slides
+
+Lütfen:
+1. Eklentiyi bu reponun kendi pazar yerinden (HTTPS adresiyle) kur.
+2. Hangi komutları çalıştıracağını bana söyle, onayımı almadan kurma.
+3. Hiçbir şifre, API anahtarı veya token isteme ve ekrana yazma.
+4. Kurulum bitince ne işe yaradığını Türkçe, kısaca anlat.
+5. Bundan sonra benimle hep Türkçe konuş, sunumları Türkçe hazırla.</pre>
+          </div>
+        </li>
+        <li class="guide-step">
+          <h3 class="guide-step__title">Ya da komutlarla kendin kur</h3>
+          <p class="guide-step__text">Claude Code'un içinde önce ilk satırı yaz, bitince ikincisini yaz (ikisini aynı anda yapıştırma):</p>
+          <div class="code-block">
+            <div class="code-block__bar">
+              <span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span>
+              <span class="code-block__label">claude-code</span>
+              <button class="code-block__copy" type="button" data-copy-target="cmd-plugin" aria-label="Kurulum komutlarını kopyala">Kopyala</button>
+            </div>
+            <pre class="code-block__pre" id="cmd-plugin">/plugin marketplace add https://github.com/zarazhangrui/frontend-slides
+/plugin install frontend-slides@frontend-slides</pre>
+          </div>
+          <p class="guide-step__text">Kısa adresi (<code>zarazhangrui/frontend-slides</code>) değil, yukarıdaki HTTPS adresini kullan; kısa adres bazı bilgisayarlarda bağlantı hatası verebiliyor.</p>
+        </li>
+        <li class="guide-step">
+          <h3 class="guide-step__title">Konunu yaz, tasarımı seç</h3>
+          <p class="guide-step__text">Köşeli parantezleri kendi bilgilerinle doldur. Müşterinin kişisel bilgilerini ve gizli fiyat detaylarını yazmana gerek yok.</p>
+          <div class="code-block">
+            <div class="code-block__bar">
+              <span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span>
+              <span class="code-block__label">ilk-mesaj.txt</span>
+              <button class="code-block__copy" type="button" data-copy-target="cmd-gorev" aria-label="İlk mesajı kopyala">Kopyala</button>
+            </div>
+            <pre class="code-block__pre" id="cmd-gorev">/frontend-slides:frontend-slides
+Türkçe bir müşteri teklif sunumu hazırla. Konuşarak anlatacağım, slaytlar sade olsun.
+
+Firmam: [ör. Yıldız Yapı, Kadıköy'de tadilat ve dekorasyon]
+Müşteri: [ör. 3 katlı ofis binası olan bir muhasebe firması]
+Anlatmak istediklerim: [ör. sorun, çözümümüz, örnek işler, süre, fiyat aralığı, iletişim]
+Slayt sayısı: [ör. 10-12]
+
+Önce 3 tasarım önizlemesi göster, ben seçeyim.</pre>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="guide__section" aria-labelledby="gorevler">
+      <span class="guide__eyebrow">Fikirler</span>
+      <h2 class="guide__h2" id="gorevler">Sonra sorabileceklerin</h2>
+      <ul class="guide-tasks">
+        <li class="guide-task"><span class="guide-task__prompt">“Masaüstündeki teklif_2019.pptx dosyasını modern bir web sunumuna çevir”</span><code class="guide-task__agent">frontend-slides</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">“Yatırımcıya göstereceğim 8 slaytlık bir şirket tanıtım sunumu hazırla”</span><code class="guide-task__agent">frontend-slides</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">“Bu sunumu PDF'e çevir, müşteriye e-postayla göndereceğim”</span><code class="guide-task__agent">frontend-slides</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">“Yeni çalışanlar için 6 slaytlık bir oryantasyon sunumu yap, renkleri logoma uydur”</span><code class="guide-task__agent">frontend-slides</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">“3. slaytı sadeleştir, fiyat tablosunu daha okunur yap”</span><code class="guide-task__agent">frontend-slides</code></li>
+      </ul>
+    </section>
+
+    <section class="guide__section" aria-labelledby="sss">
+      <span class="guide__eyebrow">SSS</span>
+      <h2 class="guide__h2" id="sss">Sık sorulan sorular</h2>
+      <div class="guide-faq">
+        <details class="guide-faq__item"><summary class="guide-faq__q">Frontend Slides ücretli mi?</summary><p class="guide-faq__a">Skill ücretsiz ve MIT lisanslı açık kaynak. Claude Code ile kullanmak için ücretli bir Claude aboneliği gerekiyor.</p></details>
+        <details class="guide-faq__item"><summary class="guide-faq__q">Sunum PowerPoint dosyası olarak mı çıkıyor?</summary><p class="guide-faq__a">Hayır, tarayıcıda açılan tek bir HTML dosyası olarak çıkıyor; telefonda da, bilgisayarda da açılır. İstersen Claude'dan PDF'e çevirmesini ya da paylaşılabilir bir link oluşturmasını isteyebilirsin.</p></details>
+        <details class="guide-faq__item"><summary class="guide-faq__q">Türkçe sunum hazırlar mı?</summary><p class="guide-faq__a">Evet. Skill'in talimatları İngilizce ama içeriği senin yazdığın dilde hazırlar. İlk mesajında “sunum Türkçe olsun” demen yeterli; Türkçe karakterlerin doğru göründüğünü bir kez kontrol et.</p></details>
+        <details class="guide-faq__item"><summary class="guide-faq__q">Eski PowerPoint dosyamı nasıl yenilerim?</summary><p class="guide-faq__a">.pptx dosyanı proje klasörüne koy ve Claude'a “Bu PowerPoint'i modern bir web sunumuna çevir” de. Metinleri, görselleri ve notları çıkarır, sana gösterir, onaylarsan yeni tasarımla yeniden kurar. Bunun için bilgisayarında Python olması gerekir; eksikse Claude kurulumunu anlatır.</p></details>
+        <details class="guide-faq__item"><summary class="guide-faq__q">Nasıl kaldırırım?</summary><p class="guide-faq__a">Claude Code'da <code>/plugin uninstall frontend-slides@frontend-slides</code> yaz ya da Claude'a “Frontend Slides eklentisini kaldır” de.</p></details>
+      </div>
+    </section>
+
+    <aside class="guide-cta" aria-labelledby="cta-title">
+      <h2 class="guide-cta__title" id="cta-title">İşletmene özel bir yapay zekâ ekibi mi istiyorsun?</h2>
+      <p class="guide-cta__text">Teklif hazırlayan, müşterilerine cevap yazan, sürecine göre ayarlanmış yapay zekâ ajanlarını birlikte kuralım.</p>
+      <div class="guide-hero__actions">
+        <a class="guide-btn guide-btn--primary" href="https://wa.me/905356134528?text=Merhaba%20Faruk%2C%20sunum%20ajan%C4%B1%20rehberinden%20ula%C5%9F%C4%B1yorum." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5Z"/></svg> WhatsApp'tan yaz</a>
+        <a class="guide-btn guide-btn--ghost" href="https://www.instagram.com/faarukkahya/" target="_blank" rel="noopener noreferrer">Instagram'da takip et</a>
+      </div>
+    </aside>
+
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <p>&copy; <span id="year">2026</span> Faruk Kahya. Tüm hakları saklıdır.</p>
+  </div>
+</footer>
+
+<script src="../../js/main.js" defer></script>
+</body>
+</html>
