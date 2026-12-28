@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meeting Insights Analyzer Kurulumu: Claude ile Toplantılarındaki Kör Noktaları Gör (Kod Bilmeden) — Faruk Kahya</title>
+<meta name="description" content="Toplantıda ne kadar konuştuğunu, kimin sözünü kestiğini, hangi zor konuyu geçiştirdiğini gör. Ücretsiz Meeting Insights Analyzer skill'ini Claude'a kod bilmeden kur. Türkçe rehber.">
+<link rel="canonical" href="https://farukkahya2882-cell.github.io/blog/toplanti-ajani-kurulumu/">
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="https://farukkahya2882-cell.github.io/blog/toplanti-ajani-kurulumu/">
+<meta property="og:title" content="Ekibinin sana söylemediği gerçek: Claude toplantı ajanı (Meeting Insights Analyzer)">
+<meta property="og:description" content="Ücretsiz Meeting Insights Analyzer skill'ini Claude'a kur: toplantı dökümlerini okusun, konuşma oranını, lafı bölmeleri ve geçiştirilen konuları örnekleriyle göstersin.">
+<meta property="og:image" content="https://farukkahya2882-cell.github.io/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Faruk Kahya — Claude toplantı ajanı kurulum rehberi">
+<meta property="og:site_name" content="Faruk Kahya">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ekibinin sana söylemediği gerçek: Claude toplantı ajanı (Meeting Insights Analyzer)">
+<meta name="twitter:description" content="Ücretsiz Meeting Insights Analyzer skill'ini Claude'a kur: toplantı dökümlerini okusun, konuşma oranını, lafı bölmeleri ve geçiştirilen konuları örnekleriyle göstersin.">
+<meta name="twitter:image" content="https://farukkahya2882-cell.github.io/assets/og-image.jpg">
+
+<meta name="theme-color" content="#0a0a0a">
+<link rel="stylesheet" href="../../css/style.css">
+<link rel="stylesheet" href="../../css/guide.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://farukkahya2882-cell.github.io/blog/toplanti-ajani-kurulumu/#article",
+      "headline": "Meeting Insights Analyzer Kurulumu: Claude ile Toplantılarındaki Kör Noktaları Gör (Kod Bilmeden)",
+      "description": "Toplantıda ne kadar konuştuğunu, kimin sözünü kestiğini, hangi zor konuyu geçiştirdiğini gör. Ücretsiz Meeting Insights Analyzer skill'ini Claude'a kod bilmeden kur. Türkçe rehber.",
+      "inLanguage": "tr",
+      "datePublished": "2026-12-29",
+      "dateModified": "2026-12-29",
+      "mainEntityOfPage": "https://farukkahya2882-cell.github.io/blog/toplanti-ajani-kurulumu/",
+      "image": "https://farukkahya2882-cell.github.io/assets/og-image.jpg",
+      "author": {
+        "@id": "https://farukkahya2882-cell.github.io/#faruk"
+      },
+      "publisher": {
+        "@id": "https://farukkahya2882-cell.github.io/#faruk"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://farukkahya2882-cell.github.io/#faruk",
+      "name": "Faruk Kahya",
+      "jobTitle": "SEO & GEO ve AI Agent Uzmanı",
+      "url": "https://farukkahya2882-cell.github.io/",
+      "sameAs": [
+        "https://www.linkedin.com/in/faruk-kahya-54ab56214/",
+        "https://www.instagram.com/faarukkahya/"
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "name": "Claude'a Meeting Insights Analyzer skill'ini kurma",
+      "inLanguage": "tr",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Claude Code'u aç",
+          "text": "Ücretli bir Claude aboneliğiyle Claude Code'u aç."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Skill'i kur",
+          "text": "Sayfadaki hazır kurulum mesajını Claude Code'a yapıştır ya da tek satırlık komutu kendin çalıştır."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Toplantı dökümlerini incelet",
+          "text": "Zoom, Google Meet veya Teams dökümlerini bir klasöre koy ve Claude'dan konuşma alışkanlıklarını analiz etmesini iste."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Meeting Insights Analyzer ücretli mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Skill ücretsiz ve açık kaynak; ComposioHQ'nun 82 bin yıldızlı awesome-claude-skills koleksiyonunda yer alıyor. Claude Code ile kullanmak için ücretli bir Claude aboneliği gerekiyor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Toplantıyı kendisi mi kaydediyor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. Kayıt almaz, ses dinlemez. Zoom, Google Meet, Teams ya da bir not alma aracından indirdiğin yazılı dökümleri (.txt, .vtt, .srt, .docx, .md) okur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Türkçe toplantılarda çalışır mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Skill'in talimatları İngilizce ama Claude Türkçe dökümü okur ve raporu Türkçe yazar. Dolgu kelime sayımında Türkçe kelimeleri (yani, şey, aslında, hani) kendin belirtirsen sonuç daha isabetli olur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ekibimi kaydetmem sorun olur mu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Toplantıyı kaydetmeden önce katılımcılara haber ver ve onay al; KVKK açısından da doğru olan bu. Dökümü yüklemeden önce müşteri adı, telefon gibi kişisel bilgileri silebilir ya da kısaltabilirsin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Nasıl kaldırırım?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Kullanıcı klasöründeki .claude/skills/meeting-insights-analyzer klasörünü sil ya da Claude'a “meeting-insights-analyzer skill'ini kaldır” de."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+
+<body class="guide-page">
+
+<a class="skip-link" href="#main">İçeriğe geç</a>
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="site-header__logo" href="../../">FK</a>
+    <button class="nav-toggle" type="button" id="nav-toggle"
+            aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç">
+      <span class="nav-toggle__bars" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Ana menü">
+      <ul class="site-nav__list">
+        <li><a href="../../#hizmetler">Hizmetler</a></li>
+        <li><a href="../../#hakkimda">Hakkımda</a></li>
+        <li><a href="../../#sss">SSS</a></li>
+        <li><a href="../../#iletisim">İletişim</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <article class="guide container">
+
+    <header class="guide-hero">
+      <span class="guide__eyebrow">Ücretsiz rehber · 5 dakikada kurulum</span>
+      <h1 class="guide-hero__title">Ekibinin sana söylemediği gerçek <span class="guide-hero__accent">Claude toplantı ajanı: Meeting Insights Analyzer</span></h1>
+      <p class="guide-hero__lead">Reel'in altına AYNA yazıp buraya geldiysen doğru yerdesin. Meeting Insights Analyzer, Claude'a eklenen ücretsiz bir skill. Toplantı dökümlerini okuyor; ne kadar konuştuğunu, kimin sözünü kestiğini, hangi zor konuyu geçiştirdiğini dakika dakika örnekleriyle gösteriyor ve nasıl düzelteceğini söylüyor.</p>
+      <div class="guide-hero__stats">
+        <div class="guide-stat"><span class="guide-stat__value">82 B</span><span class="guide-stat__label">yıldızlı koleksiyon</span></div>
+        <div class="guide-stat"><span class="guide-stat__value">5</span><span class="guide-stat__label">dosya türü (.txt .vtt .srt .docx .md)</span></div>
+        <div class="guide-stat"><span class="guide-stat__value">₺0</span><span class="guide-stat__label">açık kaynak</span></div>
+      </div>
+      <div class="guide-hero__actions">
+        <a class="guide-btn guide-btn--primary" href="#kurulum">Kuruluma geç <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+        <a class="guide-btn guide-btn--ghost" href="https://github.com/ComposioHQ/awesome-claude-skills/tree/master/meeting-insights-analyzer" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.300.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg> GitHub'da gör</a>
+      </div>
+      <p class="guide-hero__meta">Faruk Kahya · <time datetime="2026-12-29">29 Aralık 2026</time></p>
+    </header>
+
+    <aside class="guide-quick" aria-labelledby="kisa-cevap">
+      <h2 class="guide-quick__title" id="kisa-cevap">Kısa cevap</h2>
+      <ol class="guide-quick__list">
+        <li class="guide-quick__item"><div><strong>Skill'i kur</strong><span>Claude Code'a hazır mesajı yapıştır.</span></div></li>
+        <li class="guide-quick__item"><div><strong>Dökümleri ver</strong><span>Zoom / Meet / Teams yazılı dökümünü klasöre koy.</span></div></li>
+        <li class="guide-quick__item"><div><strong>Aynaya bak</strong><span>Konuşma oranı, lafı bölme, geçiştirme raporu hazır.</span></div></li>
+      </ol>
+    </aside>
+
+    <section class="guide__section" aria-labelledby="neler">
+      <span class="guide__eyebrow">Neler yapıyor?</span>
+      <h2 class="guide__h2" id="neler">Toplantılarına tutulan bir ayna</h2>
+      <p class="guide__text"><strong>Meeting Insights Analyzer</strong>, ComposioHQ'nun açık kaynak skill koleksiyonundaki bir Claude skill'i. Ekibin sana “toplantıda hep sen konuşuyorsun” demez; bu skill dökümün üstünden kanıtıyla söyler. Her bulguyu zaman damgasıyla, “ne oldu, neden önemli, nasıl düzeltirsin” diye üç parça hâlinde verir.</p>
+      <div class="guide-agents">
+        <article class="agent-card">
+          <div class="agent-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-9-9v9z"/><path d="M15 3.5A9 9 0 0 1 20.5 9H15z"/></svg></div>
+          <h3 class="agent-card__name">Konuşma oranı</h3>
+          <code class="agent-card__id">speaking ratio</code>
+          <p class="agent-card__desc">Toplantı süresinin yüzde kaçında senin konuştuğunu, kimin hiç söz alamadığını ve kaç soru sorup kaç kez hüküm verdiğini çıkarır.</p>
+        </article>
+        <article class="agent-card">
+          <div class="agent-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 11V6a2 2 0 0 0-4 0v5"/><path d="M14 10V4a2 2 0 0 0-4 0v6"/><path d="M10 10.5V6a2 2 0 0 0-4 0v8a8 8 0 0 0 16 0v-2a2 2 0 0 0-4 0"/></svg></div>
+          <h3 class="agent-card__name">Lafı bölme</h3>
+          <code class="agent-card__id">interruptions</code>
+          <p class="agent-card__desc">Kimin sözünü, toplantının hangi dakikasında kestiğini tek tek listeler; dinleme sinyallerini (soru sorma, özetleme) de gösterir.</p>
+        </article>
+        <article class="agent-card">
+          <div class="agent-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg></div>
+          <h3 class="agent-card__name">Geçiştirilen konular</h3>
+          <code class="agent-card__id">conflict avoidance</code>
+          <p class="agent-card__desc">Zam, performans, gecikme gibi zor konuları “sonra bakarız” diye nerede ertelediğini ve daha net nasıl söyleyebileceğini örnekle yazar.</p>
+        </article>
+        <article class="agent-card">
+          <div class="agent-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div>
+          <h3 class="agent-card__name">Gelişim takibi</h3>
+          <code class="agent-card__id">trend tracking</code>
+          <p class="agent-card__desc">Birden çok toplantıyı karşılaştırır: geçen aya göre daha az mı konuştun, “yani”leri azalttın mı, ekip daha çok söz alıyor mu?</p>
+        </article>
+      </div>
+      <div class="guide-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg><p><strong>Önemli:</strong> Skill kayıt almaz, ses dinlemez; yalnızca yazılı dökümleri okur. Toplantıyı kaydetmeden önce katılımcılara haber ver ve onay al. Skill'in talimatları İngilizce; Türkçe toplantılarda raporu Türkçe istemen ve Türkçe dolgu kelimelerini (yani, şey, aslında, hani) belirtmen yeterli.</p></div>
+    </section>
+
+    <section class="guide__section" id="kurulum" aria-labelledby="kurulum-baslik">
+      <span class="guide__eyebrow">Kurulum</span>
+      <h2 class="guide__h2" id="kurulum-baslik">3 adımda Meeting Insights Analyzer'ı kur</h2>
+      <div class="guide-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg><p>Gereken tek şey <strong>Claude Code</strong> ve onu açan <strong>ücretli bir Claude aboneliği</strong>. Kod bilmen gerekmiyor, şifre veya API anahtarı istenmiyor. Skill tek bir SKILL.md dosyası; eklenti pazarı gerekmez.</p></div>
+
+      <ol class="guide-steps">
+        <li class="guide-step">
+          <h3 class="guide-step__title">Kurulum mesajını Claude Code'a gönder <span class="guide-tag">En kolayı</span></h3>
+          <p class="guide-step__text">Claude Code'u aç ve bu mesajı olduğu gibi yapıştır.</p>
+          <div class="code-block">
+            <div class="code-block__bar">
+              <span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span>
+              <span class="code-block__label">kurulum-mesaji.txt</span>
+              <button class="code-block__copy" type="button" data-copy-target="install-prompt" aria-label="Kurulum mesajını kopyala">Kopyala</button>
+            </div>
+            <pre class="code-block__pre" id="install-prompt">Meeting Insights Analyzer skill'ini kurmak istiyorum:
+https://github.com/ComposioHQ/awesome-claude-skills/tree/master/meeting-insights-analyzer
+
+Lütfen:
+1. SKILL.md dosyasını kullanıcı klasörümdeki .claude/skills/meeting-insights-analyzer/ klasörüne indir.
+2. Hangi komutları çalıştıracağını bana söyle, onayımı almadan kurma.
+3. Hiçbir şifre, API anahtarı veya token isteme ve ekrana yazma.
+4. Kurulum bitince ne işe yaradığını Türkçe, kısaca anlat.
+5. Bundan sonra benimle hep Türkçe konuş, raporları Türkçe yaz.</pre>
+          </div>
+        </li>
+        <li class="guide-step">
+          <h3 class="guide-step__title">Ya da komutla kendin kur</h3>
+          <p class="guide-step__text">Mac veya Linux'ta Terminal'e şunu yaz:</p>
+          <div class="code-block">
+            <div class="code-block__bar">
+              <span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span>
+              <span class="code-block__label">terminal (Mac / Linux)</span>
+              <button class="code-block__copy" type="button" data-copy-target="cmd-mac" aria-label="Mac kurulum komutunu kopyala">Kopyala</button>
+            </div>
+            <pre class="code-block__pre" id="cmd-mac">mkdir -p ~/.claude/skills/meeting-insights-analyzer && curl -fsSL https://raw.githubusercontent.com/ComposioHQ/awesome-claude-skills/master/meeting-insights-analyzer/SKILL.md -o ~/.claude/skills/meeting-insights-analyzer/SKILL.md</pre>
+          </div>
+          <p class="guide-step__text">Windows'ta PowerShell'e şunu yaz:</p>
+          <div class="code-block">
+            <div class="code-block__bar">
+              <span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span>
+              <span class="code-block__label">powershell (Windows)</span>
+              <button class="code-block__copy" type="button" data-copy-target="cmd-win" aria-label="Windows kurulum komutunu kopyala">Kopyala</button>
+            </div>
+            <pre class="code-block__pre" id="cmd-win">$d = "$env:USERPROFILE\.claude\skills\meeting-insights-analyzer"; New-Item -ItemType Directory -Force $d | Out-Null; Invoke-WebRequest https://raw.githubusercontent.com/ComposioHQ/awesome-claude-skills/master/meeting-insights-analyzer/SKILL.md -OutFile "$d\SKILL.md"</pre>
+          </div>
+          <p class="guide-step__text">Sonra Claude Code'u kapatıp yeniden aç; <code>/skills</code> yazınca listede <strong>meeting-insights-analyzer</strong> görünmeli.</p>
+        </li>
+        <li class="guide-step">
+          <h3 class="guide-step__title">Toplantı dökümlerini incelet</h3>
+          <p class="guide-step__text">Zoom'da kayıttan sonra “Transcript” (.vtt) dosyasını indir; Google Meet ve Teams'te döküm Drive'a / OneDrive'a Word belgesi olarak düşer. Dosyaları masaüstünde bir klasöre koy, Claude Code'u o klasörde aç ve köşeli parantezleri doldur.</p>
+          <div class="code-block">
+            <div class="code-block__bar">
+              <span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span>
+              <span class="code-block__label">ilk-mesaj.txt</span>
+              <button class="code-block__copy" type="button" data-copy-target="cmd-gorev" aria-label="İlk mesajı kopyala">Kopyala</button>
+            </div>
+            <pre class="code-block__pre" id="cmd-gorev">Bu klasördeki toplantı dökümlerini meeting-insights-analyzer skill'iyle incele.
+Dökümlerde ben "[adın]" olarak geçiyorum. Toplantılar Türkçe.
+
+Raporu Türkçe yaz:
+- Her toplantıda konuşma oranım ve en az söz alan kişi
+- Kimin sözünü, hangi dakikada kestim
+- Zor bir konuyu geçiştirdiğim anlar ve nasıl daha net söyleyebilirdim
+- "yani, şey, aslında, hani" gibi dolgu kelimeleri kaç kez kullandım
+- Önümüzdeki toplantıda deneyeceğim 3 somut değişiklik</pre>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="guide__section" aria-labelledby="gorevler">
+      <span class="guide__eyebrow">Fikirler</span>
+      <h2 class="guide__h2" id="gorevler">Sonra sorabileceklerin</h2>
+      <ul class="guide-tasks">
+        <li class="guide-task"><span class="guide-task__prompt">“Son ayın toplantılarını karşılaştır: daha az mı konuşuyorum, ekip daha çok mu söz alıyor?”</span><code class="guide-task__agent">meeting-insights-analyzer</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">“Müşteri görüşmelerimde fiyat konusu açılınca nasıl davranıyorum?”</span><code class="guide-task__agent">meeting-insights-analyzer</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">“Satış ekibimdeki Mert'in görüşmelerine bak, ona vereceğim 3 geri bildirimi yaz”</span><code class="guide-task__agent">meeting-insights-analyzer</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">“Bu toplantıda alınan kararları ve kimin neyi üstlendiğini maddeler hâlinde çıkar”</span><code class="guide-task__agent">meeting-insights-analyzer</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">“Performans görüşmesine hazırlanıyorum; iyi dinlediğim anlardan örnek bul”</span><code class="guide-task__agent">meeting-insights-analyzer</code></li>
+      </ul>
+    </section>
+
+    <section class="guide__section" aria-labelledby="sss">
+      <span class="guide__eyebrow">SSS</span>
+      <h2 class="guide__h2" id="sss">Sık sorulan sorular</h2>
+      <div class="guide-faq">
+        <details class="guide-faq__item"><summary class="guide-faq__q">Meeting Insights Analyzer ücretli mi?</summary><p class="guide-faq__a">Skill ücretsiz ve açık kaynak; ComposioHQ'nun 82 bin yıldızlı awesome-claude-skills koleksiyonunda yer alıyor. Claude Code ile kullanmak için ücretli bir Claude aboneliği gerekiyor.</p></details>
+        <details class="guide-faq__item"><summary class="guide-faq__q">Toplantıyı kendisi mi kaydediyor?</summary><p class="guide-faq__a">Hayır. Kayıt almaz, ses dinlemez. Zoom, Google Meet, Teams ya da bir not alma aracından indirdiğin yazılı dökümleri (.txt, .vtt, .srt, .docx, .md) okur.</p></details>
+        <details class="guide-faq__item"><summary class="guide-faq__q">Türkçe toplantılarda çalışır mı?</summary><p class="guide-faq__a">Evet. Skill'in talimatları İngilizce ama Claude Türkçe dökümü okur ve raporu Türkçe yazar. Dolgu kelime sayımında Türkçe kelimeleri (yani, şey, aslında, hani) kendin belirtirsen sonuç daha isabetli olur.</p></details>
+        <details class="guide-faq__item"><summary class="guide-faq__q">Ekibimi kaydetmem sorun olur mu?</summary><p class="guide-faq__a">Toplantıyı kaydetmeden önce katılımcılara haber ver ve onay al; KVKK açısından da doğru olan bu. Dökümü yüklemeden önce müşteri adı, telefon gibi kişisel bilgileri silebilir ya da kısaltabilirsin.</p></details>
+        <details class="guide-faq__item"><summary class="guide-faq__q">Nasıl kaldırırım?</summary><p class="guide-faq__a">Kullanıcı klasöründeki .claude/skills/meeting-insights-analyzer klasörünü sil ya da Claude'a “meeting-insights-analyzer skill'ini kaldır” de.</p></details>
+      </div>
+    </section>
+
+    <aside class="guide-cta" aria-labelledby="cta-title">
+      <h2 class="guide-cta__title" id="cta-title">İşletmene özel bir yapay zekâ ekibi mi istiyorsun?</h2>
+      <p class="guide-cta__text">Toplantılarını analiz eden, teklif hazırlayan, müşterilerine cevap yazan, sürecine göre ayarlanmış yapay zekâ ajanlarını birlikte kuralım.</p>
+      <div class="guide-hero__actions">
+        <a class="guide-btn guide-btn--primary" href="https://wa.me/905356134528?text=Merhaba%20Faruk%2C%20toplant%C4%B1%20ajan%C4%B1%20rehberinden%20ula%C5%9F%C4%B1yorum." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5Z"/></svg> WhatsApp'tan yaz</a>
+        <a class="guide-btn guide-btn--ghost" href="https://www.instagram.com/faarukkahya/" target="_blank" rel="noopener noreferrer">Instagram'da takip et</a>
+      </div>
+    </aside>
+
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <p>&copy; <span id="year">2026</span> Faruk Kahya. Tüm hakları saklıdır.</p>
+  </div>
+</footer>
+
+<script src="../../js/main.js" defer></script>
+</body>
+</html>
