@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HR-Pro Kurulumu: Claude ile Ücretsiz Yapay Zekâ İK Ajanı (Kod Bilmeden) — Faruk Kahya</title>
+<meta name="description" content="Claude'a ücretsiz HR-Pro insan kaynakları ajanını kod bilmeden kur: iş ilanı, mülakat soruları, puanlama tablosu ve 30/60/90 günlük uyum planını dakikalar içinde hazırlasın. Türkçe rehber.">
+<link rel="canonical" href="https://farukkahya2882-cell.github.io/blog/ise-alim-ajani-kurulumu/">
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="https://farukkahya2882-cell.github.io/blog/ise-alim-ajani-kurulumu/">
+<meta property="og:title" content="Yanlış eleman sana kaça patlar? Claude İK ajanı">
+<meta property="og:description" content="İş ilanı, mülakat soruları, aday puanlama tablosu ve uyum planı hazırlayan ücretsiz HR-Pro ajanını Claude'a kod bilmeden kur.">
+<meta property="og:image" content="https://farukkahya2882-cell.github.io/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Faruk Kahya — HR-Pro İK ajanı kurulum rehberi">
+<meta property="og:site_name" content="Faruk Kahya">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Yanlış eleman sana kaça patlar? Claude İK ajanı">
+<meta name="twitter:description" content="İş ilanı, mülakat soruları, aday puanlama tablosu ve uyum planı hazırlayan ücretsiz HR-Pro ajanını Claude'a kod bilmeden kur.">
+<meta name="twitter:image" content="https://farukkahya2882-cell.github.io/assets/og-image.jpg">
+
+<meta name="theme-color" content="#0a0a0a">
+<link rel="stylesheet" href="../../css/style.css">
+<link rel="stylesheet" href="../../css/guide.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://farukkahya2882-cell.github.io/blog/ise-alim-ajani-kurulumu/#article",
+      "headline": "HR-Pro Kurulumu: Claude ile Ücretsiz Yapay Zekâ İK Ajanı (Kod Bilmeden)",
+      "description": "Claude'a ücretsiz HR-Pro insan kaynakları ajanını kod bilmeden kur: iş ilanı, mülakat soruları, puanlama tablosu ve 30/60/90 günlük uyum planını dakikalar içinde hazırlasın. Türkçe rehber.",
+      "inLanguage": "tr",
+      "datePublished": "2026-12-31",
+      "dateModified": "2026-12-31",
+      "mainEntityOfPage": "https://farukkahya2882-cell.github.io/blog/ise-alim-ajani-kurulumu/",
+      "image": "https://farukkahya2882-cell.github.io/assets/og-image.jpg",
+      "author": {
+        "@id": "https://farukkahya2882-cell.github.io/#faruk"
+      },
+      "publisher": {
+        "@id": "https://farukkahya2882-cell.github.io/#faruk"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://farukkahya2882-cell.github.io/#faruk",
+      "name": "Faruk Kahya",
+      "jobTitle": "SEO & GEO ve AI Agent Uzmanı",
+      "url": "https://farukkahya2882-cell.github.io/",
+      "sameAs": [
+        "https://www.linkedin.com/in/faruk-kahya-54ab56214/",
+        "https://www.instagram.com/faarukkahya/"
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "name": "Claude'a HR-Pro İK ajanını kurma",
+      "inLanguage": "tr",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Claude Code'u aç",
+          "text": "Ücretli bir Claude aboneliğiyle Claude Code'u aç."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Eklentiyi kur",
+          "text": "Sayfadaki hazır kurulum mesajını Claude Code'a yapıştır ya da iki komutu kendin yaz."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Pozisyonu yaz",
+          "text": "Hazır ilk mesajı kendi pozisyonunla gönder; iş ilanı, mülakat soruları, puanlama tablosu ve uyum planı gelsin."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "HR-Pro ücretli mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Eklenti ücretsiz ve MIT lisanslı açık kaynak. Kullanmak için Claude Code'u açan ücretli bir Claude aboneliği gerekiyor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Türkçe ve Türkiye'ye göre çalışıyor mu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ajanın talimatları İngilizce ama Claude'a Türkçe yazarsan Türkçe cevap verir. Ajan önce ülkeyi sorar; “Türkiye, 4857 sayılı İş Kanunu” dersen önerilerini buna göre yapar. Yine de yasal metinleri kesinleştirmeden önce bir İK uzmanına ya da avukata danış."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Avukatın veya mali müşavirin yerini tutar mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. Ajanın kendi talimatlarında da yazdığı gibi hukuki tavsiye vermez; şablon ve taslak hazırlar. İşten çıkarma, iş sözleşmesi ve SGK işleri gibi hukuki sonucu olan adımlarda bir avukata ya da mali müşavire danış."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Adayları adil puanlıyor mu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Herkese aynı soruları ve 1-5 arası net tanımlı bir puan tablosunu kullanmayı önerir, yaş, medeni durum ve din gibi yasak soruları dışarıda bırakır. Son kararı ve görüşmeyi sen yaparsın; puanlar karar değil, karşılaştırma aracıdır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Aday CV'leri nereye gidiyor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dosyalar kendi bilgisayarında kalır; Claude okumak için içeriklerini Anthropic'e gönderir. Adayların kişisel verileri KVKK kapsamında; CV'leri paylaşmadan önce telefon, adres ve T.C. kimlik numarası gibi bilgileri sil, adayları bu değerlendirme hakkında bilgilendir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Nasıl kaldırırım?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Claude Code'da '/plugin uninstall hr-legal-compliance@claude-code-workflows' yaz ya da Claude'a “HR-Pro eklentisini kaldır” de."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="guide-page">
+
+<a class="skip-link" href="#main">İçeriğe geç</a>
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="site-header__logo" href="../../">FK</a>
+    <button class="nav-toggle" type="button" id="nav-toggle"
+            aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç">
+      <span class="nav-toggle__bars" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Ana menü">
+      <ul class="site-nav__list">
+        <li><a href="../../#hizmetler">Hizmetler</a></li>
+        <li><a href="../../#hakkimda">Hakkımda</a></li>
+        <li><a href="../../#sss">SSS</a></li>
+        <li><a href="../../#iletisim">İletişim</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <article class="guide container">
+
+    <header class="guide-hero">
+      <span class="guide__eyebrow">Ücretsiz rehber · 5 dakikada kurulum</span>
+      <h1 class="guide-hero__title">Yanlış eleman sana kaça patlar? <span class="guide-hero__accent">Claude İK ajanı HR-Pro</span></h1>
+      <p class="guide-hero__lead">Reel'in altına ELEMAN yazıp buraya geldiysen doğru yerdesin. HR-Pro, Claude'a insan kaynakları uzmanı gibi çalışan bir ajan ekleyen ücretsiz bir eklenti. Aradığın pozisyonu yazıyorsun; iş ilanını, mülakat sorularını, adayları aynı ölçüyle puanlayacağın tabloyu ve işe başlayan kişinin ilk 30/60/90 gününü planlıyor.</p>
+      <div class="guide-hero__stats">
+        <div class="guide-stat"><span class="guide-stat__value">2+2</span><span class="guide-stat__label">ajan + skill</span></div>
+        <div class="guide-stat"><span class="guide-stat__value">44K★</span><span class="guide-stat__label">koleksiyonun GitHub yıldızı</span></div>
+        <div class="guide-stat"><span class="guide-stat__value">₺0</span><span class="guide-stat__label">MIT lisans</span></div>
+      </div>
+      <div class="guide-hero__actions">
+        <a class="guide-btn guide-btn--primary" href="#kurulum">Kuruluma geç <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+        <a class="guide-btn guide-btn--ghost" href="https://github.com/wshobson/agents/tree/main/plugins/hr-legal-compliance" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg> GitHub'da gör</a>
+      </div>
+      <p class="guide-hero__meta">Faruk Kahya · <time datetime="2026-12-31">31 Aralık 2026</time></p>
+    </header>
+
+    <aside class="guide-quick" aria-labelledby="kisa-cevap">
+      <h2 class="guide-quick__title" id="kisa-cevap">Kısa cevap</h2>
+      <ol class="guide-quick__list">
+        <li class="guide-quick__item"><div><strong>Eklentiyi kur</strong><span>Claude Code'a hazır mesajı yapıştır.</span></div></li>
+        <li class="guide-quick__item"><div><strong>Pozisyonu yaz</strong><span>Ne iş, kaç saat, hangi şehir, maaş aralığı.</span></div></li>
+        <li class="guide-quick__item"><div><strong>Paketi al</strong><span>İlan, mülakat soruları, puan tablosu ve uyum planı. Son karar sende.</span></div></li>
+      </ol>
+    </aside>
+
+    <section class="guide__section" aria-labelledby="neler">
+      <span class="guide__eyebrow">Neler yapıyor?</span>
+      <h2 class="guide__h2" id="neler">Cebindeki İK departmanı</h2>
+      <p class="guide__text"><strong>HR-Pro</strong>, açık kaynak <strong>wshobson/agents</strong> koleksiyonundaki <strong>hr-legal-compliance</strong> eklentisinin İK ajanı. Eklentide ayrıca bir <strong>legal-advisor</strong> ajanı ve iki skill var: <strong>employment-contract-templates</strong> (iş sözleşmesi taslak başlıkları) ve <strong>gdpr-data-handling</strong> (kişisel veri kuralları). İK uzmanı tutacak bütçen yoksa ilk eleman alımında yanında olur:</p>
+      <div class="guide-agents">
+        <article class="agent-card">
+          <div class="agent-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h12l4 4v12H4z"/><path d="M8 12h8M8 16h5"/></svg></div>
+          <h3 class="agent-card__name">İş ilanı yazar</h3>
+          <code class="agent-card__id">hr-pro</code>
+          <p class="agent-card__desc">İlk 90 günde beklenen sonuçları, olmazsa olmaz ve artı nitelikleri ayıran net bir ilan hazırlar.</p>
+        </article>
+        <article class="agent-card">
+          <div class="agent-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.7M12 17h.01"/></svg></div>
+          <h3 class="agent-card__name">Mülakat soruları</h3>
+          <code class="agent-card__id">hr-pro</code>
+          <p class="agent-card__desc">Pozisyona özel 8-12 soru: davranış, durum ve iş bilgisi karışık; yasak soruları dışarıda bırakır.</p>
+        </article>
+        <article class="agent-card">
+          <div class="agent-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.4 5.9.8-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.8z"/></svg></div>
+          <h3 class="agent-card__name">Puan tablosu</h3>
+          <code class="agent-card__id">hr-pro</code>
+          <p class="agent-card__desc">Her yetkinlik için 1-5 arası tanımlı puanlar; adayları kafana göre değil, aynı ölçüyle karşılaştırırsın.</p>
+        </article>
+        <article class="agent-card">
+          <div class="agent-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div>
+          <h3 class="agent-card__name">Uyum planı</h3>
+          <code class="agent-card__id">hr-pro</code>
+          <p class="agent-card__desc">İşe başlayan kişi için ilk hafta programı ve 30/60/90 günlük hedefler, kontrol günleriyle.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="guide__section" id="kurulum" aria-labelledby="kurulum-baslik">
+      <span class="guide__eyebrow">Kurulum</span>
+      <h2 class="guide__h2" id="kurulum-baslik">3 adımda İK ajanını kur</h2>
+      <div class="guide-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg><p>Gereken tek şey <strong>Claude Code</strong> ve onu açan <strong>ücretli bir Claude aboneliği</strong>. Kod bilmen gerekmiyor; aşağıdaki mesajı yapıştırman yeterli.</p></div>
+
+      <ol class="guide-steps">
+        <li class="guide-step">
+          <h3 class="guide-step__title">Kurulum mesajını Claude Code'a gönder <span class="guide-tag">En kolayı</span></h3>
+          <p class="guide-step__text">Claude Code'u aç, bu mesajı olduğu gibi yapıştır. Claude her adımı anlatır ve izin ister.</p>
+          <div class="code-block">
+            <div class="code-block__bar">
+              <span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span>
+              <span class="code-block__label">kurulum-mesaji.txt</span>
+              <button class="code-block__copy" type="button" data-copy-target="install-prompt" aria-label="Kurulum mesajını kopyala">Kopyala</button>
+            </div>
+            <pre class="code-block__pre" id="install-prompt">HR-Pro İK ajanını kurmak istiyorum:
+https://github.com/wshobson/agents/tree/main/plugins/hr-legal-compliance
+
+Lütfen:
+1. Sadece hr-legal-compliance eklentisini kur (claude-code-workflows pazar yerinden).
+2. Hangi komutları çalıştıracağını bana söyle, onayımı almadan kurma.
+3. Hiçbir şifre, API anahtarı veya token isteme ve ekrana yazma.
+4. Kurulum bitince neler yapabildiğini Türkçe, 3 maddeyle anlat.
+5. Bundan sonra benimle hep Türkçe konuş.</pre>
+          </div>
+        </li>
+        <li class="guide-step">
+          <h3 class="guide-step__title">Ya da komutlarla kendin kur</h3>
+          <p class="guide-step__text">Claude Code'un içinde sırayla şunları yaz:</p>
+          <div class="code-block">
+            <div class="code-block__bar">
+              <span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span>
+              <span class="code-block__label">claude-code</span>
+              <button class="code-block__copy" type="button" data-copy-target="cmd-plugin" aria-label="Eklenti komutlarını kopyala">Kopyala</button>
+            </div>
+            <pre class="code-block__pre" id="cmd-plugin">/plugin marketplace add wshobson/agents
+/plugin install hr-legal-compliance@claude-code-workflows</pre>
+          </div>
+        </li>
+        <li class="guide-step">
+          <h3 class="guide-step__title">Claude Code'u yeniden aç ve pozisyonu yaz</h3>
+          <p class="guide-step__text">Köşeli parantezleri kendi bilgilerinle doldur. Ajan eksik bilgi için en fazla üç soru sorar.</p>
+          <div class="code-block">
+            <div class="code-block__bar">
+              <span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span>
+              <span class="code-block__label">ilk-mesaj.txt</span>
+              <button class="code-block__copy" type="button" data-copy-target="cmd-gorev" aria-label="İlk mesajı kopyala">Kopyala</button>
+            </div>
+            <pre class="code-block__pre" id="cmd-gorev">Benimle Türkçe konuş. hr-pro ajanını kullan.
+Ülke: Türkiye (4857 sayılı İş Kanunu). İşletmem: [ne iş yapıyoruz, şehir, kaç çalışan].
+Aradığım pozisyon: [satış danışmanı], [tam zamanlı], maaş aralığı [..].
+Hazırla:
+1. Kısa ve net bir iş ilanı (Türkçe).
+2. 10 mülakat sorusu ve her soru için 1-5 arası puan tablosu.
+3. İşe başlayan kişi için 30/60/90 günlük uyum planı.
+Yasak ve ayrımcı soru koyma. Bilmediğin bilgiyi uydurma, bana sor; kararı ben vereceğim.</pre>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="guide__section" aria-labelledby="gorevler">
+      <span class="guide__eyebrow">Fikirler</span>
+      <h2 class="guide__h2" id="gorevler">İK ajanına yaptırabileceklerin</h2>
+      <ul class="guide-tasks">
+        <li class="guide-task"><span class="guide-task__prompt">“Bu üç adayın notlarını puan tablosuna göre karşılaştır, kimle ikinci görüşme yapmalıyım?”</span><code class="guide-task__agent">hr-pro</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">“Olumsuz sonuç alan adaylara kibar ve kısa bir ret mesajı yaz”</span><code class="guide-task__agent">hr-pro</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">“Yeni başlayan kasiyer için ilk haftanın gün gün programını çıkar”</span><code class="guide-task__agent">hr-pro</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">“Çalışanlarım için basit bir yıllık izin ve geç kalma kuralları metni hazırla”</span><code class="guide-task__agent">hr-pro</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">“Altı ayını dolduran çalışan için performans değerlendirme formu yap”</span><code class="guide-task__agent">hr-pro</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">“İş sözleşmesi taslağında olması gereken başlıkları listele, avukatıma götüreceğim”</span><code class="guide-task__agent">employment-contract-templates</code></li>
+      </ul>
+    </section>
+
+    <section class="guide__section" aria-labelledby="sss">
+      <span class="guide__eyebrow">SSS</span>
+      <h2 class="guide__h2" id="sss">Sık sorulan sorular</h2>
+      <div class="guide-faq">
+        <details class="guide-faq__item"><summary class="guide-faq__q">HR-Pro ücretli mi?</summary><p class="guide-faq__a">Eklenti ücretsiz ve MIT lisanslı açık kaynak. Kullanmak için Claude Code'u açan ücretli bir Claude aboneliği gerekiyor.</p></details>
+        <details class="guide-faq__item"><summary class="guide-faq__q">Türkçe ve Türkiye'ye göre çalışıyor mu?</summary><p class="guide-faq__a">Ajanın talimatları İngilizce ama Claude'a Türkçe yazarsan Türkçe cevap verir. Ajan önce ülkeyi sorar; “Türkiye, 4857 sayılı İş Kanunu” dersen önerilerini buna göre yapar. Yine de yasal metinleri kesinleştirmeden önce bir İK uzmanına ya da avukata danış.</p></details>
+        <details class="guide-faq__item"><summary class="guide-faq__q">Avukatın veya mali müşavirin yerini tutar mı?</summary><p class="guide-faq__a">Hayır. Ajanın kendi talimatlarında da yazdığı gibi hukuki tavsiye vermez; şablon ve taslak hazırlar. İşten çıkarma, iş sözleşmesi ve SGK işleri gibi hukuki sonucu olan adımlarda bir avukata ya da mali müşavire danış.</p></details>
+        <details class="guide-faq__item"><summary class="guide-faq__q">Adayları adil puanlıyor mu?</summary><p class="guide-faq__a">Herkese aynı soruları ve 1-5 arası net tanımlı bir puan tablosunu kullanmayı önerir, yaş, medeni durum ve din gibi yasak soruları dışarıda bırakır. Son kararı ve görüşmeyi sen yaparsın; puanlar karar değil, karşılaştırma aracıdır.</p></details>
+        <details class="guide-faq__item"><summary class="guide-faq__q">Aday CV'leri nereye gidiyor?</summary><p class="guide-faq__a">Dosyalar kendi bilgisayarında kalır; Claude okumak için içeriklerini Anthropic'e gönderir. Adayların kişisel verileri KVKK kapsamında; CV'leri paylaşmadan önce telefon, adres ve T.C. kimlik numarası gibi bilgileri sil, adayları bu değerlendirme hakkında bilgilendir.</p></details>
+        <details class="guide-faq__item"><summary class="guide-faq__q">Nasıl kaldırırım?</summary><p class="guide-faq__a">Claude Code'da <code>/plugin uninstall hr-legal-compliance@claude-code-workflows</code> yaz ya da Claude'a “HR-Pro eklentisini kaldır” de.</p></details>
+      </div>
+    </section>
+
+    <aside class="guide-cta" aria-labelledby="cta-title">
+      <h2 class="guide-cta__title" id="cta-title">İşletmene özel bir yapay zekâ ekibi mi istiyorsun?</h2>
+      <p class="guide-cta__text">İşe alımdan müşteri hizmetine kadar, kendi sürecine göre ayarlanmış yapay zekâ ajanlarını birlikte kuralım.</p>
+      <div class="guide-hero__actions">
+        <a class="guide-btn guide-btn--primary" href="https://wa.me/905356134528?text=Merhaba%20Faruk%2C%20%C4%B0K%20ajan%C4%B1%20rehberinden%20ula%C5%9F%C4%B1yorum." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5Z"/></svg> WhatsApp'tan yaz</a>
+        <a class="guide-btn guide-btn--ghost" href="https://www.instagram.com/faarukkahya/" target="_blank" rel="noopener noreferrer">Instagram'da takip et</a>
+      </div>
+    </aside>
+
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <p>&copy; <span id="year">2026</span> Faruk Kahya. Tüm hakları saklıdır.</p>
+  </div>
+</footer>
+
+<script src="../../js/main.js" defer></script>
+</body>
+</html>
