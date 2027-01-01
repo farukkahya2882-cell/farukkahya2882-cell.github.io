@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Plan Ajanı Kurulumu: 2027 Hedeflerini 90 Günlük Plana Çevir (Kod Bilmeden) — Faruk Kahya</title>
+<meta name="description" content="Claude'a ücretsiz plan ajanını (CEOS, 23 skill) kod bilmeden kur: yıllık hedefini 90 günlük hedeflere bölsün, her birine sorumlu ve tarih koysun, haftalık karneni tutsun. Türkçe rehber.">
+<link rel="canonical" href="https://farukkahya2882-cell.github.io/blog/plan-ajani-kurulumu/">
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="https://farukkahya2882-cell.github.io/blog/plan-ajani-kurulumu/">
+<meta property="og:title" content="Yeni yıl hedeflerin hâlâ kafanda mı? Claude plan ajanı">
+<meta property="og:description" content="Yıllık hedefini 90 günlük plana bölen, haftalık karneni tutan ücretsiz Claude paketini kod bilmeden kur.">
+<meta property="og:image" content="https://farukkahya2882-cell.github.io/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Faruk Kahya — Claude plan ajanı kurulum rehberi">
+<meta property="og:site_name" content="Faruk Kahya">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Yeni yıl hedeflerin hâlâ kafanda mı? Claude plan ajanı">
+<meta name="twitter:description" content="Yıllık hedefini 90 günlük plana bölen, haftalık karneni tutan ücretsiz Claude paketini kod bilmeden kur.">
+<meta name="twitter:image" content="https://farukkahya2882-cell.github.io/assets/og-image.jpg">
+
+<meta name="theme-color" content="#0a0a0a">
+<link rel="stylesheet" href="../../css/style.css">
+<link rel="stylesheet" href="../../css/guide.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://farukkahya2882-cell.github.io/blog/plan-ajani-kurulumu/#article",
+      "headline": "Claude Plan Ajanı Kurulumu: 2027 Hedeflerini 90 Günlük Plana Çevir (Kod Bilmeden)",
+      "description": "Claude'a ücretsiz plan ajanını (CEOS, 23 skill) kod bilmeden kur: yıllık hedefini 90 günlük hedeflere bölsün, her birine sorumlu ve tarih koysun, haftalık karneni tutsun. Türkçe rehber.",
+      "inLanguage": "tr",
+      "datePublished": "2027-01-02",
+      "dateModified": "2027-01-02",
+      "mainEntityOfPage": "https://farukkahya2882-cell.github.io/blog/plan-ajani-kurulumu/",
+      "image": "https://farukkahya2882-cell.github.io/assets/og-image.jpg",
+      "author": {
+        "@id": "https://farukkahya2882-cell.github.io/#faruk"
+      },
+      "publisher": {
+        "@id": "https://farukkahya2882-cell.github.io/#faruk"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://farukkahya2882-cell.github.io/#faruk",
+      "name": "Faruk Kahya",
+      "jobTitle": "SEO & GEO ve AI Agent Uzmanı",
+      "url": "https://farukkahya2882-cell.github.io/",
+      "sameAs": [
+        "https://www.linkedin.com/in/faruk-kahya-54ab56214/",
+        "https://www.instagram.com/faarukkahya/"
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "name": "Claude'a plan ajanını (CEOS) kurma",
+      "inLanguage": "tr",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Claude Code'u aç",
+          "text": "Ücretli bir Claude aboneliğiyle Claude Code'u aç."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Paketi kur",
+          "text": "Sayfadaki hazır kurulum mesajını Claude Code'a yapıştır ya da git clone ve ./setup.sh komutlarını kendin çalıştır."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Yıllık hedefini ver",
+          "text": "Claude Code'u ceos klasöründe aç, hazır ilk mesajı gönder; 90 günlük hedefler, sorumlular ve haftalık karne hazırlansın."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Paket ücretli mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Paket ücretsiz ve MIT lisanslı açık kaynak. Kullanmak için Claude Code'u açan ücretli bir Claude aboneliği gerekiyor. Aylık ek ücret, üyelik veya uygulama yok."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Verilerim nerede duruyor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hedeflerin, karne rakamların ve notların bilgisayarındaki ceos klasöründe düz metin (markdown) dosyalar olarak durur. Veritabanı, bulut hesabı veya üçüncü bir uygulama yok. Yalnızca Claude ile konuşurken ilgili dosyalar Claude'a gönderilir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Türkçe çalışıyor mu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Skill talimatları İngilizce ama Claude'a Türkçe yazarsan Türkçe cevap verir ve dosyaları Türkçe doldurur. İlk mesajda “benimle hep Türkçe konuş” demen yeterli."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Tek kişilik işletmede işe yarar mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Paket aslında yönetim ekipleri için EOS (Traction kitabındaki yöntem) üzerine kurulu; tek başınaysan bütün hedeflerin sorumlusu sen olursun. Haftalık karne ve 90 günlük hedefler tek kişide de çok işe yarar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "EOS'un resmi aracı mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. CEOS, yatırımcı Brad Feld'in hazırladığı bağımsız bir açık kaynak projedir; EOS Worldwide ile bağlantılı değildir. Yöntemi uygulamana yardım eder, danışman yerine geçmez."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Nasıl kaldırırım?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ceos klasöründe terminalde ./setup.sh --uninstall yaz ya da Claude'a “CEOS skill'lerini kaldır” de. Verilerin data klasöründe kalır, silinmez."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="guide-page">
+
+<a class="skip-link" href="#main">İçeriğe geç</a>
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="site-header__logo" href="../../">FK</a>
+    <button class="nav-toggle" type="button" id="nav-toggle"
+            aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç">
+      <span class="nav-toggle__bars" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Ana menü">
+      <ul class="site-nav__list">
+        <li><a href="../../#hizmetler">Hizmetler</a></li>
+        <li><a href="../../#hakkimda">Hakkımda</a></li>
+        <li><a href="../../#sss">SSS</a></li>
+        <li><a href="../../#iletisim">İletişim</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <article class="guide container">
+
+    <header class="guide-hero">
+      <span class="guide__eyebrow">Ücretsiz rehber · 10 dakikada kurulum</span>
+      <h1 class="guide-hero__title">Yeni yıl hedeflerin hâlâ kafanda mı? <span class="guide-hero__accent">Claude plan ajanı</span></h1>
+      <p class="guide-hero__lead">Reel'in altına PLAN yazıp buraya geldiysen doğru yerdesin. Her yıl aynı söz, aralıkta aynı pişmanlık… Bu ücretsiz paket Claude'u senin plan takipçine çeviriyor: yıllık hedefini 90 günlük büyük hedeflere bölüyor, her birine bir sorumlu ve teslim tarihi koyuyor, her hafta rakamlarını karnede tutup geride kalanı hemen söylüyor.</p>
+      <div class="guide-hero__stats">
+        <div class="guide-stat"><span class="guide-stat__value">23</span><span class="guide-stat__label">yönetim skill'i</span></div>
+        <div class="guide-stat"><span class="guide-stat__value">90</span><span class="guide-stat__label">günlük hedef döngüsü</span></div>
+        <div class="guide-stat"><span class="guide-stat__value">₺0</span><span class="guide-stat__label">MIT lisans</span></div>
+      </div>
+      <div class="guide-hero__actions">
+        <a class="guide-btn guide-btn--primary" href="#kurulum">Kuruluma geç <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+        <a class="guide-btn guide-btn--ghost" href="https://github.com/bradfeld/ceos" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg> GitHub'da gör</a>
+      </div>
+      <p class="guide-hero__meta">Faruk Kahya · <time datetime="2027-01-02">2 Ocak 2027</time></p>
+    </header>
+
+    <aside class="guide-quick" aria-labelledby="kisa-cevap">
+      <h2 class="guide-quick__title" id="kisa-cevap">Kısa cevap</h2>
+      <ol class="guide-quick__list">
+        <li class="guide-quick__item"><div><strong>Paketi kur</strong><span>Claude Code'a hazır mesajı yapıştır.</span></div></li>
+        <li class="guide-quick__item"><div><strong>Hedefini yaz</strong><span>“Bu yıl ciroyu %40 artırmak istiyorum” gibi tek cümle yeter.</span></div></li>
+        <li class="guide-quick__item"><div><strong>Her hafta rakam ver</strong><span>Karneni tutar, geride kalan hedefi söyler. Kararı sen verirsin.</span></div></li>
+      </ol>
+    </aside>
+
+    <section class="guide__section" aria-labelledby="neler">
+      <span class="guide__eyebrow">Neler yapıyor?</span>
+      <h2 class="guide__h2" id="neler">Cebindeki plan takipçisi</h2>
+      <p class="guide__text">Paketin adı <strong>CEOS</strong> (Claude + EOS). Ünlü yatırımcı <strong>Brad Feld</strong>'in hazırladığı açık kaynak proje, “Traction” kitabıyla bilinen <strong>EOS</strong> yönetim yöntemini Claude Code'a 23 skill olarak getiriyor. En çok işine yarayacak dördü:</p>
+      <div class="guide-agents">
+        <article class="agent-card">
+          <div class="agent-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></div>
+          <h3 class="agent-card__name">90 günlük hedefler</h3>
+          <code class="agent-card__id">ceos-rocks</code>
+          <p class="agent-card__desc">Yılın hedefini 3-7 büyük “taşa” böler. Her taşın tek sorumlusu, ölçülebilir sonucu ve çeyrek sonu teslim tarihi olur; “yolunda / geride” durumunu takip eder.</p>
+        </article>
+        <article class="agent-card">
+          <div class="agent-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 15l3-3 3 2 4-5"/></svg></div>
+          <h3 class="agent-card__name">Haftalık karne</h3>
+          <code class="agent-card__id">ceos-scorecard</code>
+          <p class="agent-card__desc">İşletmenin sağlığını gösteren 5-15 rakamı (teklif, yeni müşteri, ciro…) her hafta kaydeder, hedefin altında kalanı ve gidişatı söyler.</p>
+        </article>
+        <article class="agent-card">
+          <div class="agent-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div>
+          <h3 class="agent-card__name">Yıllık plan</h3>
+          <code class="agent-card__id">ceos-annual</code>
+          <p class="agent-card__desc">Geçen yılı değerlendirir, yeni yılın 1 yıllık planını ve ilk çeyreğin hedeflerini çıkarır. Tam da bu günler için.</p>
+        </article>
+        <article class="agent-card">
+          <div class="agent-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14.8c1.9.7 3 2.4 3.5 5.2"/></svg></div>
+          <h3 class="agent-card__name">Haftalık toplantı</h3>
+          <code class="agent-card__id">ceos-l10</code>
+          <p class="agent-card__desc">Ekiple 90 dakikalık düzenli haftalık toplantıyı yönetir: karne, hedefler, yapılacaklar ve sorunların çözümü aynı sırayla.</p>
+        </article>
+      </div>
+      <p class="guide__text">Diğerleri: nakit akışı (<strong>ceos-cashflow</strong>), işi devretme (<strong>ceos-delegate</strong>), süreç yazma (<strong>ceos-process</strong>), vizyon belgesi (<strong>ceos-vto</strong>), organizasyon şeması, çeyrek planlama, ekip değerlendirme ve genel durum paneli. Hepsi bilgisayarındaki bir klasörde düz metin dosyalarla çalışır; ayrı bir uygulama veya abonelik yok.</p>
+    </section>
+
+    <section class="guide__section" id="kurulum" aria-labelledby="kurulum-baslik">
+      <span class="guide__eyebrow">Kurulum</span>
+      <h2 class="guide__h2" id="kurulum-baslik">3 adımda plan ajanını kur</h2>
+      <div class="guide-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg><p>Gereken: <strong>Claude Code</strong>, onu açan <strong>ücretli bir Claude aboneliği</strong> ve <strong>Git</strong> (Windows'ta Claude Code kurulurken gelen Git Bash yeterli). Kod bilmen gerekmiyor. Önemli: paket, hedeflerini <strong>ceos</strong> klasöründe tutar; bu yüzden Claude Code'u her seferinde bu klasörde açman gerekir.</p></div>
+
+      <ol class="guide-steps">
+        <li class="guide-step">
+          <h3 class="guide-step__title">Kurulum mesajını Claude Code'a gönder <span class="guide-tag">En kolayı</span></h3>
+          <p class="guide-step__text">Claude Code'u aç, bu mesajı olduğu gibi yapıştır. Claude her adımı anlatır ve izin ister.</p>
+          <div class="code-block">
+            <div class="code-block__bar">
+              <span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span>
+              <span class="code-block__label">kurulum-mesaji.txt</span>
+              <button class="code-block__copy" type="button" data-copy-target="install-prompt" aria-label="Kurulum mesajını kopyala">Kopyala</button>
+            </div>
+            <pre class="code-block__pre" id="install-prompt">CEOS plan paketini kurmak istiyorum:
+https://github.com/bradfeld/ceos
+
+Lütfen:
+1. Repoyu ana klasörüme (kullanıcı klasörü) "ceos" adıyla klonla.
+2. ceos klasöründe ./setup.sh komutunu çalıştır (skill'leri ~/.claude/skills altına bağlar).
+3. Hangi komutları çalıştıracağını önce söyle, onayımı almadan çalıştırma.
+4. Sonra templates klasöründeki şablonlardan data klasörünü benim için oluştur: şirket adımı, bu çeyreği (2027-Q1) ve ekipteki kişileri bana tek tek sor.
+5. Kurulum bitince ceos klasörünün tam yolunu ve neler yapabildiğini Türkçe, 3 maddeyle anlat.
+6. Bundan sonra benimle hep Türkçe konuş.</pre>
+          </div>
+        </li>
+        <li class="guide-step">
+          <h3 class="guide-step__title">Ya da komutlarla kendin kur</h3>
+          <p class="guide-step__text">Terminali (Windows'ta Git Bash) aç ve sırayla şunları yaz. <code>init</code> adımı şirket adını, çeyreği, ekibi ve toplantı gününü sorar:</p>
+          <div class="code-block">
+            <div class="code-block__bar">
+              <span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span>
+              <span class="code-block__label">terminal</span>
+              <button class="code-block__copy" type="button" data-copy-target="cmd-plugin" aria-label="Kurulum komutlarını kopyala">Kopyala</button>
+            </div>
+            <pre class="code-block__pre" id="cmd-plugin">git clone https://github.com/bradfeld/ceos.git
+cd ceos
+./setup.sh init</pre>
+          </div>
+        </li>
+        <li class="guide-step">
+          <h3 class="guide-step__title">Claude Code'u ceos klasöründe aç ve planını çıkar</h3>
+          <p class="guide-step__text">Terminalde <code>cd ceos</code> yazıp <code>claude</code> ile Claude Code'u aç. Köşeli parantezleri kendi bilgilerinle doldur:</p>
+          <div class="code-block">
+            <div class="code-block__bar">
+              <span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span><span class="code-block__dot" aria-hidden="true"></span>
+              <span class="code-block__label">ilk-mesaj.txt</span>
+              <button class="code-block__copy" type="button" data-copy-target="cmd-gorev" aria-label="İlk mesajı kopyala">Kopyala</button>
+            </div>
+            <pre class="code-block__pre" id="cmd-gorev">Benimle Türkçe konuş. ceos-annual ve ceos-rocks skill'lerini kullan.
+İşletmem: [ne satıyoruz, şehir, kaç kişiyiz].
+2027 hedefim: [ciroyu %40 artırmak / ikinci şubeyi açmak].
+Hazırla:
+1. Bu hedefi Ocak-Mart için en fazla 5 büyük hedefe (rock) böl; her birine tek sorumlu, ölçülebilir sonuç ve 31 Mart teslim tarihi koy.
+2. Her hafta takip etmem gereken 5-7 rakamlık bir karne (ceos-scorecard) öner, her rakama haftalık hedef yaz.
+3. Her pazartesi bana soracağın kısa kontrol sorularını yaz.
+Bilmediğin rakamı uydurma, bana sor.</pre>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="guide__section" aria-labelledby="gorevler">
+      <span class="guide__eyebrow">Fikirler</span>
+      <h2 class="guide__h2" id="gorevler">Plan ajanına yaptırabileceklerin</h2>
+      <ul class="guide-tasks">
+        <li class="guide-task"><span class="guide-task__prompt">“Bu hafta rakamlarım: 14 teklif, 5 yeni müşteri, 92.000 TL ciro. Karneye işle, hedefin altında kalanı söyle”</span><code class="guide-task__agent">ceos-scorecard</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">“Hedeflerim ne durumda? Geride kalanlar için bu hafta ne yapmalıyım?”</span><code class="guide-task__agent">ceos-rocks</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">“Haftalık ekip toplantımızı başlat”</span><code class="guide-task__agent">ceos-l10</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">“Nakit akışımı 8 başlıkta değerlendir, paranın nerede sıkıştığını bul”</span><code class="guide-task__agent">ceos-cashflow</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">“Hangi işleri devretmeliyim? Benim yapmam gerekmeyenleri ayıkla”</span><code class="guide-task__agent">ceos-delegate</code></li>
+        <li class="guide-task"><span class="guide-task__prompt">“Satış sürecimizi adım adım yaz, yeni gelen eleman da uygulayabilsin”</span><code class="guide-task__agent">ceos-process</code></li>
+      </ul>
+    </section>
+
+    <section class="guide__section" aria-labelledby="sss">
+      <span class="guide__eyebrow">SSS</span>
+      <h2 class="guide__h2" id="sss">Sık sorulan sorular</h2>
+      <div class="guide-faq">
+        <details class="guide-faq__item"><summary class="guide-faq__q">Paket ücretli mi?</summary><p class="guide-faq__a">Paket ücretsiz ve MIT lisanslı açık kaynak. Kullanmak için Claude Code'u açan ücretli bir Claude aboneliği gerekiyor. Aylık ek ücret, üyelik veya uygulama yok.</p></details>
+        <details class="guide-faq__item"><summary class="guide-faq__q">Verilerim nerede duruyor?</summary><p class="guide-faq__a">Hedeflerin, karne rakamların ve notların bilgisayarındaki ceos klasöründe düz metin (markdown) dosyalar olarak durur. Veritabanı, bulut hesabı veya üçüncü bir uygulama yok. Yalnızca Claude ile konuşurken ilgili dosyalar Claude'a gönderilir.</p></details>
+        <details class="guide-faq__item"><summary class="guide-faq__q">Türkçe çalışıyor mu?</summary><p class="guide-faq__a">Skill talimatları İngilizce ama Claude'a Türkçe yazarsan Türkçe cevap verir ve dosyaları Türkçe doldurur. İlk mesajda “benimle hep Türkçe konuş” demen yeterli.</p></details>
+        <details class="guide-faq__item"><summary class="guide-faq__q">Tek kişilik işletmede işe yarar mı?</summary><p class="guide-faq__a">Evet. Paket aslında yönetim ekipleri için EOS (Traction kitabındaki yöntem) üzerine kurulu; tek başınaysan bütün hedeflerin sorumlusu sen olursun. Haftalık karne ve 90 günlük hedefler tek kişide de çok işe yarar.</p></details>
+        <details class="guide-faq__item"><summary class="guide-faq__q">EOS'un resmi aracı mı?</summary><p class="guide-faq__a">Hayır. CEOS, yatırımcı Brad Feld'in hazırladığı bağımsız bir açık kaynak projedir; EOS Worldwide ile bağlantılı değildir. Yöntemi uygulamana yardım eder, danışman yerine geçmez.</p></details>
+        <details class="guide-faq__item"><summary class="guide-faq__q">Nasıl kaldırırım?</summary><p class="guide-faq__a">ceos klasöründe terminalde <code>./setup.sh --uninstall</code> yaz ya da Claude'a “CEOS skill'lerini kaldır” de. Verilerin data klasöründe kalır, silinmez.</p></details>
+      </div>
+    </section>
+
+    <aside class="guide-cta" aria-labelledby="cta-title">
+      <h2 class="guide-cta__title" id="cta-title">İşletmene özel bir yapay zekâ ekibi mi istiyorsun?</h2>
+      <p class="guide-cta__text">Hedef takibinden müşteri mesajlarına kadar, kendi sürecine göre ayarlanmış yapay zekâ ajanlarını birlikte kuralım.</p>
+      <div class="guide-hero__actions">
+        <a class="guide-btn guide-btn--primary" href="https://wa.me/905356134528?text=Merhaba%20Faruk%2C%20plan%20ajan%C4%B1%20rehberinden%20ula%C5%9F%C4%B1yorum." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5Z"/></svg> WhatsApp'tan yaz</a>
+        <a class="guide-btn guide-btn--ghost" href="https://www.instagram.com/faarukkahya/" target="_blank" rel="noopener noreferrer">Instagram'da takip et</a>
+      </div>
+    </aside>
+
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <p>&copy; <span id="year">2027</span> Faruk Kahya. Tüm hakları saklıdır.</p>
+  </div>
+</footer>
+
+<script src="../../js/main.js" defer></script>
+</body>
+</html>
